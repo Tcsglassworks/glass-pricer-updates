@@ -8,7 +8,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 4.29
+   "abr": 4.6
   },
   {
    "id": "t24",
@@ -16,7 +16,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 9.27
+   "abr": 9.93
   },
   {
    "id": "t254",
@@ -24,7 +24,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 9.54
+   "abr": 10.21
   },
   {
    "id": "t322",
@@ -32,7 +32,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 11.35
+   "abr": 12.16
   },
   {
    "id": "t324",
@@ -40,7 +40,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 21.07
+   "abr": 22.57
   },
   {
    "id": "t33",
@@ -48,7 +48,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 21.89
+   "abr": 23.45
   },
   {
    "id": "t342",
@@ -56,7 +56,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 16.5
+   "abr": 17.67
   },
   {
    "id": "t64",
@@ -64,7 +64,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 29.16
+   "abr": 31.24
   },
   {
    "id": "t653",
@@ -72,7 +72,7 @@
    "brand": "simax",
    "type": "tube",
    "unit": "length",
-   "abr": 39.04
+   "abr": 41.82
   },
   {
    "id": "r22",
@@ -80,7 +80,7 @@
    "brand": "simax",
    "type": "clear",
    "unit": "length",
-   "abr": 18.86
+   "abr": 20.2
   },
   {
    "id": "r25",
@@ -88,7 +88,7 @@
    "brand": "simax",
    "type": "clear",
    "unit": "length",
-   "abr": 25.34
+   "abr": 27.14
   },
   {
    "id": "nsAbsinthe",
@@ -96,7 +96,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 100
+   "asheville": 100,
+   "abr": 100.0
   },
   {
    "id": "nsAlaskanThunder",
@@ -104,7 +105,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 68,
+   "abr": 85.0,
    "asheville": 84.96
   },
   {
@@ -139,7 +140,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 89.65,
+   "abr": 115.0,
    "asheville": 114.88
   },
   {
@@ -156,7 +157,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 81.92
+   "asheville": 81.92,
+   "abr": 82.0
   },
   {
    "id": "nsBlackLightning",
@@ -164,7 +166,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 70,
+   "abr": 90.0,
    "asheville": 89.92
   },
   {
@@ -181,7 +183,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 124.96
+   "asheville": 124.96,
+   "abr": 125.0
   },
   {
    "id": "nsBlueExotic",
@@ -189,7 +192,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 124.96
+   "asheville": 124.96,
+   "abr": 125.0
   },
   {
    "id": "nsBlueGreen",
@@ -205,7 +209,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 89.92
+   "asheville": 89.92,
+   "abr": 90.0
   },
   {
    "id": "nsBlueSpruce",
@@ -213,7 +218,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76.16
+   "asheville": 76.16,
+   "abr": 76.0
   },
   {
    "id": "nsBlueThunder",
@@ -221,7 +227,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 61,
+   "abr": 85.0,
    "asheville": 84.96
   },
   {
@@ -230,7 +236,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsBubblegum",
@@ -238,7 +245,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 93.12
+   "asheville": 93.12,
+   "abr": 93.0
   },
   {
    "id": "nsBubblegumSatin",
@@ -254,7 +262,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 100
+   "asheville": 100,
+   "abr": 100.0
   },
   {
    "id": "nsCanary",
@@ -270,7 +279,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsCaramel",
@@ -278,7 +288,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 83.6,
+   "abr": 105.0,
    "asheville": 104.96
   },
   {
@@ -295,7 +305,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsCherry",
@@ -319,7 +330,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 49.6
+   "asheville": 49.6,
+   "abr": 49.95
   },
   {
    "id": "nsCrystalBliss",
@@ -336,7 +348,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 40.96
+   "asheville": 40.96,
+   "abr": 58.5
   },
   {
    "id": "dbap",
@@ -344,7 +357,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 95.72,
+   "abr": 100.0,
    "asheville": 100
   },
   {
@@ -362,7 +375,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 94.88
+   "asheville": 94.88,
+   "abr": 95.0
   },
   {
    "id": "nsDarkMulti",
@@ -370,7 +384,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 84.96
+   "asheville": 84.96,
+   "abr": 85.0
   },
   {
    "id": "nsDarkOrange",
@@ -378,7 +393,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 100
+   "asheville": 100,
+   "abr": 100.0
   },
   {
    "id": "nsDarkRuby",
@@ -386,7 +402,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 76,
+   "abr": 95.0,
    "asheville": 95.04
   },
   {
@@ -403,7 +419,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 61.12
+   "asheville": 61.12,
+   "abr": 61.0
   },
   {
    "id": "nsDevilsPunch",
@@ -411,7 +428,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 74.88
+   "asheville": 74.88,
+   "abr": 75.0
   },
   {
    "id": "nsDoubleAmberPurple",
@@ -419,7 +437,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 150,
+   "abr": 125.0,
    "asheville": 124.96
   },
   {
@@ -444,7 +462,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 89.92
+   "asheville": 89.92,
+   "abr": 90.0
   },
   {
    "id": "nsEvergreen",
@@ -452,7 +471,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76.16
+   "asheville": 76.16,
+   "abr": 76.0
   },
   {
    "id": "nsExperimentalGreen5",
@@ -469,7 +489,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 58.5,
+   "abr": 75.0,
    "asheville": 75.04
   },
   {
@@ -487,7 +507,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76.16
+   "asheville": 76.16,
+   "abr": 76.0
   },
   {
    "id": "nsGargoyle",
@@ -495,7 +516,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsGarnet",
@@ -503,7 +525,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 90.08
+   "asheville": 90.08,
+   "abr": 90.0
   },
   {
    "id": "nsGhost",
@@ -511,7 +534,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 93.12
+   "asheville": 93.12,
+   "abr": 93.0
   },
   {
    "id": "nsGlacierBlue",
@@ -519,7 +543,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 64.48
+   "asheville": 64.48,
+   "abr": 64.5
   },
   {
    "id": "nsGoldenrod",
@@ -536,7 +561,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 84.96
+   "asheville": 84.96,
+   "abr": 85.0
   },
   {
    "id": "gap",
@@ -544,7 +570,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 150,
+   "abr": 125.0,
    "asheville": 124.96
   },
   {
@@ -553,7 +579,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 114.88
+   "asheville": 114.88,
+   "abr": 115.0
   },
   {
    "id": "nsGrizzly",
@@ -561,7 +588,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "hya",
@@ -578,7 +606,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 93.12
+   "asheville": 93.12,
+   "abr": 93.0
   },
   {
    "id": "nsIceBlue",
@@ -586,7 +615,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 64.64
+   "asheville": 64.64,
+   "abr": 64.5
   },
   {
    "id": "nsIndigoAventurine",
@@ -594,7 +624,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 70.08
+   "asheville": 70.08,
+   "abr": 70.0
   },
   {
    "id": "nsIrrid",
@@ -602,7 +633,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 89.92
+   "asheville": 89.92,
+   "abr": 90.0
   },
   {
    "id": "nsIvoryPink",
@@ -635,7 +667,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 64.64
+   "asheville": 64.64,
+   "abr": 64.5
   },
   {
    "id": "nsKarmaline",
@@ -659,7 +692,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 87.52,
+   "abr": 87.5,
    "asheville": 87.36
   },
   {
@@ -668,7 +701,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 92.4,
+   "abr": 100.0,
    "asheville": 100
   },
   {
@@ -686,7 +719,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 72.48
+   "asheville": 72.48,
+   "abr": 72.5
   },
   {
    "id": "nsLochNess",
@@ -694,7 +728,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.56
+   "asheville": 58.56,
+   "abr": 76.0
   },
   {
    "id": "nsLokisLipstick",
@@ -702,7 +737,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 100
+   "asheville": 100,
+   "abr": 100.0
   },
   {
    "id": "nsLucy",
@@ -727,7 +763,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 64.48
+   "asheville": 64.48,
+   "abr": 64.5
   },
   {
    "id": "nsMidnight",
@@ -735,7 +772,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsMilkyGemini",
@@ -751,7 +789,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsMint",
@@ -759,7 +798,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 70.08
+   "asheville": 70.08,
+   "abr": 70.0
   },
   {
    "id": "nsMojoCFL",
@@ -775,7 +815,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 68,
+   "abr": 80.0,
    "asheville": 80
   },
   {
@@ -784,7 +824,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 89.92
+   "asheville": 89.92,
+   "abr": 90.0
   },
   {
    "id": "nsNemo",
@@ -792,7 +833,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 100
+   "asheville": 100,
+   "abr": 100.0
   },
   {
    "id": "nsNile",
@@ -800,7 +842,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 124.96
+   "asheville": 124.96,
+   "abr": 125.0
   },
   {
    "id": "nsNinja",
@@ -816,7 +859,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 64.64
+   "asheville": 64.64,
+   "abr": 64.5
   },
   {
    "id": "nsOpalLavender",
@@ -848,7 +892,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.56
+   "asheville": 58.56,
+   "abr": 58.5
   },
   {
    "id": "nsOrange",
@@ -856,7 +901,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 100
+   "asheville": 100,
+   "abr": 100.0
   },
   {
    "id": "nsOrangeSorbet",
@@ -864,7 +910,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsOregonGrey",
@@ -914,7 +961,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 87.36
+   "asheville": 87.36,
+   "abr": 87.5
   },
   {
    "id": "plum",
@@ -922,7 +970,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 76,
+   "abr": 95.0,
    "asheville": 94.88
   },
   {
@@ -931,7 +979,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 72.48
+   "asheville": 72.48,
+   "abr": 72.5
   },
   {
    "id": "nsPomegranate",
@@ -939,7 +988,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 89.92
+   "asheville": 89.92,
+   "abr": 90.0
   },
   {
    "id": "nsPoppy",
@@ -947,7 +997,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsPurpleLilac",
@@ -955,7 +1006,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 93.12
+   "asheville": 93.12,
+   "abr": 93.0
   },
   {
    "id": "nsPurpleSatin",
@@ -963,7 +1015,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 84.96
+   "asheville": 84.96,
+   "abr": 85.0
   },
   {
    "id": "nsPurpleUrple",
@@ -980,7 +1033,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 114.88
+   "asheville": 114.88,
+   "abr": 115.0
   },
   {
    "id": "nsRootBeer",
@@ -988,7 +1042,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 94.88
+   "asheville": 94.88,
+   "abr": 95.0
   },
   {
    "id": "nsRoswell",
@@ -996,7 +1051,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsRuby",
@@ -1012,7 +1068,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 84.96
+   "asheville": 84.96,
+   "abr": 80.0
   },
   {
    "id": "nsRubySlippers",
@@ -1020,7 +1077,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 94.88
+   "asheville": 94.88,
+   "abr": 95.0
   },
   {
    "id": "nsRust",
@@ -1028,7 +1086,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 90.08
+   "asheville": 90.08,
+   "abr": 90.0
   },
   {
    "id": "nsSaltedButter",
@@ -1036,7 +1095,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsSeafoamTidePool",
@@ -1052,7 +1112,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 80
+   "asheville": 80,
+   "abr": 80.0
   },
   {
    "id": "nsSilverAqua",
@@ -1060,7 +1121,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 95.04
+   "asheville": 95.04,
+   "abr": 95.0
   },
   {
    "id": "nsSilverBullet",
@@ -1068,7 +1130,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 64.5,
+   "abr": 80.0,
    "asheville": 80
   },
   {
@@ -1077,7 +1139,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 61,
+   "abr": 85.0,
    "asheville": 84.96
   },
   {
@@ -1086,7 +1148,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 94.88
+   "asheville": 94.88,
+   "abr": 95.0
   },
   {
    "id": "nsSilverUnobtanium",
@@ -1094,7 +1157,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 95.04
+   "asheville": 95.04,
+   "abr": 95.0
   },
   {
    "id": "nsSiriusly",
@@ -1102,7 +1166,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 93.12
+   "asheville": 93.12,
+   "abr": 93.0
   },
   {
    "id": "nsSkyline",
@@ -1119,7 +1184,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsStarWhite",
@@ -1136,7 +1202,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 72.64
+   "asheville": 72.64,
+   "abr": 72.5
   },
   {
    "id": "sub",
@@ -1144,7 +1211,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 87.52,
+   "abr": 100.0,
    "asheville": 100
   },
   {
@@ -1161,7 +1228,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsTanSilverCreek",
@@ -1169,7 +1237,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 84.96
+   "asheville": 84.96,
+   "abr": 85.0
   },
   {
    "id": "nsTimber",
@@ -1177,7 +1246,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 76
+   "asheville": 76,
+   "abr": 76.0
   },
   {
    "id": "nsTitan",
@@ -1193,7 +1263,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 99.04
+   "asheville": 99.04,
+   "abr": 99.0
   },
   {
    "id": "nsTurboAmethyst",
@@ -1201,7 +1272,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 61.12
+   "asheville": 61.12,
+   "abr": 61.0
   },
   {
    "id": "nsTurboCobalt",
@@ -1217,7 +1289,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 89.92
+   "asheville": 89.92,
+   "abr": 90.0
   },
   {
    "id": "nsUnobtanium",
@@ -1234,7 +1307,8 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "asheville": 72.48
+   "asheville": 72.48,
+   "abr": 72.5
   },
   {
    "id": "nsViolet",
@@ -1242,7 +1316,7 @@
    "brand": "ns",
    "type": "color",
    "unit": "lb",
-   "abr": 87.52,
+   "abr": 87.5,
    "asheville": 87.52
   },
   {
@@ -1259,7 +1333,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 66.76
+   "maker": 69.0
   },
   {
    "id": "gaAmazonBronze",
@@ -1267,7 +1341,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 63.29
+   "maker": 75.0
   },
   {
    "id": "gaBanana",
@@ -1275,7 +1349,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 66.76
+   "maker": 69.0
   },
   {
    "id": "gaChocolateCrayon",
@@ -1283,7 +1357,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 66.76
+   "maker": 69.0
   },
   {
    "id": "gaPersimmonStrike",
@@ -1291,7 +1365,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 62.42
+   "maker": 64.0
   },
   {
    "id": "gaPurpleLuster",
@@ -1299,7 +1373,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 62.42
+   "maker": 63.5
   },
   {
    "id": "gaRaindrop",
@@ -1307,7 +1381,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 66.76
+   "maker": 69.0
   },
   {
    "id": "gaSilverStrike4",
@@ -1315,7 +1389,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 62.42
+   "maker": 63.5
   },
   {
    "id": "gaSilverStrike5",
@@ -1323,7 +1397,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 63.29
+   "maker": 69.0
   },
   {
    "id": "gaSingularPassion",
@@ -1339,7 +1413,7 @@
    "brand": "ga",
    "type": "color",
    "unit": "lb",
-   "maker": 66.76
+   "maker": 69.0
   },
   {
    "id": "gaTriplePassion",
@@ -1373,7 +1447,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgAmethystRedOpal",
@@ -1407,7 +1482,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgCaine",
@@ -1415,7 +1491,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 52
+   "asheville": 52,
+   "abr": 52.0
   },
   {
    "id": "lgDenseAmethystOpal",
@@ -1432,7 +1509,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 52
+   "asheville": 52,
+   "abr": 52.0
   },
   {
    "id": "lgDenseMoonlightWhiteOpal",
@@ -1440,7 +1518,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgDraculaRed",
@@ -1457,7 +1536,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgGarnetOpalStrike",
@@ -1483,7 +1563,7 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "abr": 150,
+   "abr": 120.0,
    "asheville": 120
   },
   {
@@ -1528,7 +1608,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 52
+   "asheville": 52,
+   "abr": 52.0
   },
   {
    "id": "lgKleinBlue",
@@ -1553,7 +1634,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgLightStrikingBorealis",
@@ -1570,7 +1652,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgLilithRedOpal",
@@ -1596,7 +1679,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgMistyGreen",
@@ -1640,7 +1724,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgPurpleOpal",
@@ -1648,7 +1733,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgPurpleRedOpal",
@@ -1656,7 +1742,7 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "abr": 101.96,
+   "abr": 84.95,
    "asheville": 84.8
   },
   {
@@ -1762,7 +1848,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgSilverOrangeStrikingBorealis",
@@ -1797,7 +1884,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgSorakaGreenSparkleOpal",
@@ -1829,7 +1917,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 52
+   "asheville": 52,
+   "abr": 52.0
   },
   {
    "id": "lgTransparentGreenOpal",
@@ -1837,7 +1926,8 @@
    "brand": "lg",
    "type": "color",
    "unit": "lb",
-   "asheville": 58.88
+   "asheville": 58.88,
+   "abr": 59.0
   },
   {
    "id": "lgVenusDarkSeaBlueOpal",
@@ -1906,7 +1996,7 @@
    "brand": "mo",
    "type": "color",
    "unit": "lb",
-   "abr": 74.75
+   "abr": 80.5
   },
   {
    "id": "moInfinity2",
