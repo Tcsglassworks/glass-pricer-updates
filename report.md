@@ -1,11 +1,21 @@
 # Glass price check, 2026-12-21
 
 ## ABR Imagery
-Read 2664 products and matched 181 of the 184 items we have prices for.
+Read 2664 products and matched 189 of the 191 items we have prices for.
 
-**Not found this time, so the old price was kept:** Experimental Green #5, Jade, Silver Amber Purple
+**Changed:**
+- Berry Gumbolt: new to $58.50
+- Canary: new to $76.00
+- Cherry: new to $76.00
+- Jade: $76.00 to $95.00
+- Lava: new to $76.00
+- Luna Blue UV: new to $93.00
+- Ninja: new to $76.00
+- Turbo Cobalt: new to $49.50
 
-**Color rods the store sells that aren't on our list (115):**
+**Not found this time, so the old price was kept:** Experimental Green #5, Silver Amber Purple
+
+**Color rods the store sells that aren't on our list (107):**
 - Lunar Glass Royal Blue
 - Momka Rod - Alaska Night
 - Momka Rod - Almond Nugget
@@ -104,31 +114,21 @@ Read 2664 products and matched 181 of the 184 items we have prices for.
 - Northstar Fat Rod - Pomegranate - Firsts
 - Northstar Purple Satin Translucent Rod
 - Northstar Rod - Banana Split - Experimental
-- Northstar Rod - Berry Gumboldt - Firsts
-- Northstar Rod - Canary Yellow - Firsts
-- Northstar Rod - Cherry Red - Firsts
 - Northstar Rod - Egyptian White - Firsts
 - Northstar Rod - Experimental Green - Firsts
 - Northstar Rod - Intense Blue-Green - Firsts
-- Northstar Rod - Jade Green - Firsts
-- Northstar Rod - Lava Orange - Firsts
-- Northstar Rod - Luna (UV) - Firsts
 - Northstar Rod - Mauvelous - Firsts
-- Northstar Rod - Ninja Black - Firsts
 - Northstar Rod - Peach - Firsts
 - Northstar Rod - Ruby K - Firsts
 - Northstar Rod - Ruby Red Strike - Firsts
-- Northstar Rod - Turbo Cobalt Blue - Firsts
 - Northstar Rod - Yellow Strike - Firsts
 
 ## Asheville Glass Supply
-Read 199 products and matched 187 of the 198 items we have prices for.
+Read 199 products and matched 189 of the 198 items we have prices for.
 
-**Not found this time, so the old price was kept:** Aquamania, Big Bird, Dark Amethyst, Double Amber Purple, Loch Ness, Milky Gemini, Opal Skyline, Opalescent Peach, Pastel Porcelain Beige, Persephone, Sunset Lava
+**Not found this time, so the old price was kept:** Aquamania, Dark Amethyst, Loch Ness, Milky Gemini, Opal Skyline, Opalescent Peach, Pastel Porcelain Beige, Persephone, Sunset Lava
 
-**Color rods the store sells that aren't on our list (3):**
-- Exp. #195 Big Bird- Dense Cad. Yellow
-- NS-026 Double AmberPurple Rod
+**Color rods the store sells that aren't on our list (1):**
 - Northstar OG one-offs
 
 ## Glass Alchemy
