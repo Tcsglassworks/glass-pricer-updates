@@ -29,7 +29,7 @@ SAME = {"cobalt light": "blue cobalt light", "cobalt dark": "blue cobalt dark", 
 DROP = {"rod", "rods", "first", "firsts", "northstar", "ns", "lunar", "glass", "momka", "momkas", "simax",
         "clear", "tubing", "tube", "boro", "mm", "transitional", "transtional"}
 REJECT = re.compile(r"\b(odds?|2nds?|seconds?|bottom|frit|powder|stringers?|slugs?|sluggers?|sample|pack|jar|"
-                    r"cane|bars?|shorts|scallop|daisy|iris|profile|grab)\b", re.I)
+                    r"fat|one[- ]?offs?|cane|bars?|shorts|scallop|daisy|iris|profile|grab)\b", re.I)
 
 
 def get(url):
@@ -161,6 +161,38 @@ def is_color_rod(store, p):
     return store == "maker" or any(b in both for b in ("northstar", "lunar", "momka")) or bool(re.match(r"\s*(ns|exp)\b", t, re.I))
 
 
+def nice(title, brand):
+    """'Momka Rod - Cherry Brandy' -> 'Cherry Brandy', 'Triple Passion, 786' -> 'Triple Passion'."""
+    t = re.sub(r"\s*\([^)]*\)", "", title)
+    t = re.sub(r",\s*[\d-]+.*$", "", t)
+    t = re.sub(r"^\s*(lunar glass|northstar|momka'?s?)\s*(experimental\s+)?(rods?\s*-\s*)?", "", t, flags=re.I)
+    t = re.sub(r"^\s*(ns-?\d+(-L)?|(ns\s+)?exp\.?\s*#?\s*\d+)\s*", "", t, flags=re.I)
+    t = re.sub(r"\s*-?\s*\b(firsts?|rods?|experimental|translucent)\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s*-?\s*\b(firsts?|rods?|experimental)\s*$", "", t, flags=re.I)
+    return t.strip(" -")
+
+
+def add_new(data, store, products):
+    """Put color rods we don't have yet on the list. Older batches of a color we have are skipped."""
+    added = []
+    for p in products:
+        t = p.get("title", "")
+        if not is_color_rod(store, p) or re.search(r"old stock|transitional", t, re.I) or read_store(store, [p], data["items"]):
+            continue
+        both = f"{t} {p.get('vendor') or ''}".lower()
+        brand = "ga" if store == "maker" else "lg" if "lunar" in both else "mo" if "momka" in both else "ns"
+        name = nice(t, brand)
+        if not name or any(i["brand"] == brand and color_key(i["name"]) == color_key(name) for i in data["items"]):
+            continue
+        slug = brand + re.sub(r"\W", "", name, flags=re.A)
+        if any(i["id"] == slug for i in data["items"]):
+            continue
+        data["items"].append({"id": slug, "name": name, "brand": brand, "type": "color", "unit": "lb",
+                              store: round(per_lb(store, p["variants"]), 2)})
+        added.append(name)
+    return added
+
+
 def apply(data, store, found):
     """Update prices in place. Returns (changed, needs_a_look)."""
     changed, odd = [], []
@@ -195,6 +227,12 @@ def main():
         reached += 1
         changed, odd = apply(data, store, found)
         any_change |= bool(changed)
+        if "--add-new" in sys.argv:
+            added = add_new(data, store, products)
+            any_change |= bool(added)
+            if added:
+                lines += [f"Added {len(added)} new colors: " + ", ".join(added)]
+                found.update(read_store(store, products, data["items"]))
         have = sum(1 for i in data["items"] if i.get(store))
         lines.append(f"Read {len(products)} products and matched {len(found)} of the {have} items we have prices for.")
         for title, rows in (("Changed", changed), ("Big jumps, not applied. Please check these", odd)):

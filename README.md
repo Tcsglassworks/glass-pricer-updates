@@ -25,6 +25,8 @@ After that it runs by itself every Monday morning. GitHub may pause the schedule
 
 If you're uploading by hand, include the `.github` folder, because it holds the schedule. If your computer hides it, turn on hidden files (Mac: Command + Shift + period).
 
+To add colors the stores have started selling, tick **Also add colors that aren't on the list yet** when you press **Run workflow**.
+
 ## How it protects your prices
 - If a store can't be reached, or a price is missing or $0.00, the last good price stays.
 - If a price moves more than 40%, it isn't used. It's listed in `report.md` so you can check it.

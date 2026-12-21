@@ -52,4 +52,10 @@ for i in d["items"]:            # fixed prices, so real price changes never affe
 changed, odd = p.apply(d, "abr", {"ap": 104, "aur": 9.0})
 item = {i["id"]: i for i in d["items"]}
 assert [c[0] for c in changed] == ["Amber Purple"] and item["ap"]["abr"] == 104 and item["aur"]["abr"] == 89.65 and odd
+d = copy.deepcopy(data)
+d["items"] = [i for i in d["items"] if i["id"] in ("ap", "moInfinity2")]
+got = p.add_new(d, "abr", [P("Momka Rod - Cherry Brandy", ("LB", "80.50")), P("Momka Infinity 2 Rod", ("LB", "80.50")),
+                           P("Northstar Rod - Mauvelous - Firsts", ("LB", "76.00")), P("Northstar Fat Rod - Pomegranate - Firsts", ("LB", "76.00"))])
+assert got == ["Cherry Brandy", "Mauvelous"] and d["items"][-1]["id"] == "nsMauvelous", got
+assert p.nice("Dragon Tears, 5981", "ga") == "Dragon Tears" and p.nice("Lunar Glass Royal Blue", "lg") == "Royal Blue"
 print("All checks passed")
