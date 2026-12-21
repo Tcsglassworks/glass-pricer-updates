@@ -1,0 +1,1920 @@
+{
+ "updated": "2026-12-21",
+ "checked": "2026-12-21",
+ "items": [
+  {
+   "id": "t22",
+   "name": "Simax 22 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.29
+  },
+  {
+   "id": "t24",
+   "name": "Simax 24 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.27
+  },
+  {
+   "id": "t254",
+   "name": "Simax 25.4 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.54
+  },
+  {
+   "id": "t322",
+   "name": "Simax 32 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 11.35
+  },
+  {
+   "id": "t324",
+   "name": "Simax 32 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 21.07
+  },
+  {
+   "id": "t33",
+   "name": "Simax 33 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 21.89
+  },
+  {
+   "id": "t342",
+   "name": "Simax 34 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 16.5
+  },
+  {
+   "id": "t64",
+   "name": "Simax 64 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 29.16
+  },
+  {
+   "id": "t653",
+   "name": "Simax 65 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 39.04
+  },
+  {
+   "id": "r22",
+   "name": "Simax 22 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 18.86
+  },
+  {
+   "id": "r25",
+   "name": "Simax 25.4 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 25.34
+  },
+  {
+   "id": "nsAbsinthe",
+   "name": "Absinthe",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 100
+  },
+  {
+   "id": "nsAlaskanThunder",
+   "name": "Alaskan Thunder",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 68,
+   "asheville": 84.96
+  },
+  {
+   "id": "ap",
+   "name": "Amber Purple",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 100,
+   "asheville": 100
+  },
+  {
+   "id": "nsAmberPurplious",
+   "name": "Amber Purplious",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 65,
+   "asheville": 64.96
+  },
+  {
+   "id": "nsAquamania",
+   "name": "Aquamania",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 50.08
+  },
+  {
+   "id": "aur",
+   "name": "Aurora",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 89.65,
+   "asheville": 114.88
+  },
+  {
+   "id": "nsBerryGumbolt",
+   "name": "Berry Gumbolt",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.56
+  },
+  {
+   "id": "nsBigBird",
+   "name": "Big Bird",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 81.92
+  },
+  {
+   "id": "nsBlackLightning",
+   "name": "Black Lightning",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 70,
+   "asheville": 89.92
+  },
+  {
+   "id": "nsBloodRed",
+   "name": "Blood Red",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 70.08
+  },
+  {
+   "id": "nsBlueCaramel",
+   "name": "Blue Caramel",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 124.96
+  },
+  {
+   "id": "nsBlueExotic",
+   "name": "Blue Exotic",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 124.96
+  },
+  {
+   "id": "nsBlueGreen",
+   "name": "Blue Green",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 80
+  },
+  {
+   "id": "nsBlueMoon",
+   "name": "Blue Moon",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 89.92
+  },
+  {
+   "id": "nsBlueSpruce",
+   "name": "Blue Spruce",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76.16
+  },
+  {
+   "id": "nsBlueThunder",
+   "name": "Blue Thunder",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 61,
+   "asheville": 84.96
+  },
+  {
+   "id": "nsBrillo",
+   "name": "Brillo",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsBubblegum",
+   "name": "Bubblegum",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 93.12
+  },
+  {
+   "id": "nsBubblegumSatin",
+   "name": "Bubblegum Satin",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 80
+  },
+  {
+   "id": "nsButterscotch",
+   "name": "Butterscotch",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 100
+  },
+  {
+   "id": "nsCanary",
+   "name": "Canary",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsCanyonRose",
+   "name": "Canyon Rose",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsCaramel",
+   "name": "Caramel",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 83.6,
+   "asheville": 104.96
+  },
+  {
+   "id": "nsCashewCream",
+   "name": "Cashew Cream",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.96
+  },
+  {
+   "id": "nsChanterelle",
+   "name": "Chanterelle",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsCherry",
+   "name": "Cherry",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsCherryBomb",
+   "name": "Cherry Bomb",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 70.08
+  },
+  {
+   "id": "nsCobaltBlue",
+   "name": "Cobalt Blue",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 49.6
+  },
+  {
+   "id": "nsCrystalBliss",
+   "name": "Crystal Bliss",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 58.5,
+   "asheville": 58.56
+  },
+  {
+   "id": "nsDarkAmethyst",
+   "name": "Dark Amethyst",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 40.96
+  },
+  {
+   "id": "dbap",
+   "name": "Dark Blue Amber Purple",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 95.72,
+   "asheville": 100
+  },
+  {
+   "id": "nsDarkCobaltBlue",
+   "name": "Dark Cobalt Blue",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 49.5,
+   "asheville": 49.6
+  },
+  {
+   "id": "nsDarkGarnet",
+   "name": "Dark Garnet",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 94.88
+  },
+  {
+   "id": "nsDarkMulti",
+   "name": "Dark Multi",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 84.96
+  },
+  {
+   "id": "nsDarkOrange",
+   "name": "Dark Orange",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 100
+  },
+  {
+   "id": "nsDarkRuby",
+   "name": "Dark Ruby",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 76,
+   "asheville": 95.04
+  },
+  {
+   "id": "nsDarkTidePool",
+   "name": "Dark Tide Pool",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.96
+  },
+  {
+   "id": "nsDeepSeaBlue",
+   "name": "Deep Sea Blue",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 61.12
+  },
+  {
+   "id": "nsDevilsPunch",
+   "name": "Devil's Punch",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 74.88
+  },
+  {
+   "id": "nsDoubleAmberPurple",
+   "name": "Double Amber Purple",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 150,
+   "asheville": 124.96
+  },
+  {
+   "id": "nsEctoplasm",
+   "name": "Ectoplasm",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 80
+  },
+  {
+   "id": "nsEgyptianWhiteSand",
+   "name": "Egyptian White Sand",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76.16
+  },
+  {
+   "id": "nsEnglishIvy",
+   "name": "English Ivy",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 89.92
+  },
+  {
+   "id": "nsEvergreen",
+   "name": "Evergreen",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76.16
+  },
+  {
+   "id": "nsExperimentalGreen5",
+   "name": "Experimental Green #5",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 81.5,
+   "asheville": 81.6
+  },
+  {
+   "id": "nsExtraLightYellow",
+   "name": "Extra Light Yellow",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 58.5,
+   "asheville": 75.04
+  },
+  {
+   "id": "nsForestGreen",
+   "name": "Forest Green",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 76,
+   "asheville": 76.16
+  },
+  {
+   "id": "nsGalaxy",
+   "name": "Galaxy",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76.16
+  },
+  {
+   "id": "nsGargoyle",
+   "name": "Gargoyle",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsGarnet",
+   "name": "Garnet",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 90.08
+  },
+  {
+   "id": "nsGhost",
+   "name": "Ghost",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 93.12
+  },
+  {
+   "id": "nsGlacierBlue",
+   "name": "Glacier Blue",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.48
+  },
+  {
+   "id": "nsGoldenrod",
+   "name": "Goldenrod",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 76,
+   "asheville": 76
+  },
+  {
+   "id": "nsGratefulBlue",
+   "name": "Grateful Blue",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 84.96
+  },
+  {
+   "id": "gap",
+   "name": "Green Amber Purple",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 150,
+   "asheville": 124.96
+  },
+  {
+   "id": "nsGreenExotic",
+   "name": "Green Exotic",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 114.88
+  },
+  {
+   "id": "nsGrizzly",
+   "name": "Grizzly",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "hya",
+   "name": "Hyacinth",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 70,
+   "asheville": 70.08
+  },
+  {
+   "id": "nsHydra",
+   "name": "Hydra",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 93.12
+  },
+  {
+   "id": "nsIceBlue",
+   "name": "Ice Blue",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.64
+  },
+  {
+   "id": "nsIndigoAventurine",
+   "name": "Indigo Aventurine",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 70.08
+  },
+  {
+   "id": "nsIrrid",
+   "name": "Irrid",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 89.92
+  },
+  {
+   "id": "nsIvoryPink",
+   "name": "Ivory Pink",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.96
+  },
+  {
+   "id": "nsIvoryWhite",
+   "name": "Ivory White",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.96
+  },
+  {
+   "id": "nsJade",
+   "name": "Jade",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 76,
+   "asheville": 94.88
+  },
+  {
+   "id": "nsJetBlack",
+   "name": "Jet Black",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.64
+  },
+  {
+   "id": "nsKarmaline",
+   "name": "Karmaline",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 100
+  },
+  {
+   "id": "nsLava",
+   "name": "Lava",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "lav",
+   "name": "Lavender",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 87.52,
+   "asheville": 87.36
+  },
+  {
+   "id": "lbap",
+   "name": "Light Blue Amber Purple",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.4,
+   "asheville": 100
+  },
+  {
+   "id": "nsLightCobaltBlue",
+   "name": "Light Cobalt Blue",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 49.5,
+   "asheville": 49.6
+  },
+  {
+   "id": "nsLightOregonGrey",
+   "name": "Light Oregon Grey",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 72.48
+  },
+  {
+   "id": "nsLochNess",
+   "name": "Loch Ness",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.56
+  },
+  {
+   "id": "nsLokisLipstick",
+   "name": "Loki's Lipstick",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 100
+  },
+  {
+   "id": "nsLucy",
+   "name": "Lucy",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 79,
+   "asheville": 77.44
+  },
+  {
+   "id": "nsLunaBlueUV",
+   "name": "Luna Blue UV",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 93.12
+  },
+  {
+   "id": "nsMapleSyrup",
+   "name": "Maple Syrup",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.48
+  },
+  {
+   "id": "nsMidnight",
+   "name": "Midnight",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsMilkyGemini",
+   "name": "Milky Gemini",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 40
+  },
+  {
+   "id": "nsMillenniumMoss",
+   "name": "Millennium Moss",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsMint",
+   "name": "Mint",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 70.08
+  },
+  {
+   "id": "nsMojoCFL",
+   "name": "Mojo CFL",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 70.08
+  },
+  {
+   "id": "nsMulti",
+   "name": "Multi",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 68,
+   "asheville": 80
+  },
+  {
+   "id": "nsMysteryAventurine",
+   "name": "Mystery Aventurine",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 89.92
+  },
+  {
+   "id": "nsNemo",
+   "name": "Nemo",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 100
+  },
+  {
+   "id": "nsNile",
+   "name": "Nile",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 124.96
+  },
+  {
+   "id": "nsNinja",
+   "name": "Ninja",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsOnyx",
+   "name": "Onyx",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.64
+  },
+  {
+   "id": "nsOpalLavender",
+   "name": "Opal Lavender",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 120
+  },
+  {
+   "id": "nsOpalSkyline",
+   "name": "Opal Skyline",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 40
+  },
+  {
+   "id": "nsOpalescentPeach",
+   "name": "Opalescent Peach",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 50.08
+  },
+  {
+   "id": "nsOpaqueAqua",
+   "name": "Opaque Aqua",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.56
+  },
+  {
+   "id": "nsOrange",
+   "name": "Orange",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 100
+  },
+  {
+   "id": "nsOrangeSorbet",
+   "name": "Orange Sorbet",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsOregonGrey",
+   "name": "Oregon Grey",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.5,
+   "asheville": 72.64
+  },
+  {
+   "id": "nsPastelPorcelainBeige",
+   "name": "Pastel Porcelain Beige",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 44.96
+  },
+  {
+   "id": "nsPastelPorcelainPink",
+   "name": "Pastel Porcelain Pink",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 70.08
+  },
+  {
+   "id": "nsPeriwinkle",
+   "name": "Periwinkle",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 68,
+   "asheville": 68
+  },
+  {
+   "id": "nsPersephone",
+   "name": "Persephone",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 49.92
+  },
+  {
+   "id": "nsPink",
+   "name": "Pink",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 87.36
+  },
+  {
+   "id": "plum",
+   "name": "Plum Krazy",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 76,
+   "asheville": 94.88
+  },
+  {
+   "id": "nsPlumKush",
+   "name": "Plum Kush",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 72.48
+  },
+  {
+   "id": "nsPomegranate",
+   "name": "Pomegranate",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 89.92
+  },
+  {
+   "id": "nsPoppy",
+   "name": "Poppy",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsPurpleLilac",
+   "name": "Purple Lilac",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 93.12
+  },
+  {
+   "id": "nsPurpleSatin",
+   "name": "Purple Satin",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 84.96
+  },
+  {
+   "id": "nsPurpleUrple",
+   "name": "Purple Urple",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.5,
+   "asheville": 72.64
+  },
+  {
+   "id": "nsRedExotic",
+   "name": "Red Exotic",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 114.88
+  },
+  {
+   "id": "nsRootBeer",
+   "name": "Root Beer",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 94.88
+  },
+  {
+   "id": "nsRoswell",
+   "name": "Roswell",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsRuby",
+   "name": "Ruby",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 84.96
+  },
+  {
+   "id": "nsRubyLight",
+   "name": "Ruby Light",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 84.96
+  },
+  {
+   "id": "nsRubySlippers",
+   "name": "Ruby Slippers",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 94.88
+  },
+  {
+   "id": "nsRust",
+   "name": "Rust",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 90.08
+  },
+  {
+   "id": "nsSaltedButter",
+   "name": "Salted Butter",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsSeafoamTidePool",
+   "name": "Seafoam Tide Pool",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 64.96
+  },
+  {
+   "id": "nsSilverAmethyst",
+   "name": "Silver Amethyst",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 80
+  },
+  {
+   "id": "nsSilverAqua",
+   "name": "Silver Aqua",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 95.04
+  },
+  {
+   "id": "nsSilverBullet",
+   "name": "Silver Bullet",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 64.5,
+   "asheville": 80
+  },
+  {
+   "id": "nsSilverCreek",
+   "name": "Silver Creek",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 61,
+   "asheville": 84.96
+  },
+  {
+   "id": "nsSilverSeaweed",
+   "name": "Silver Seaweed",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 94.88
+  },
+  {
+   "id": "nsSilverUnobtanium",
+   "name": "Silver Unobtanium",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 95.04
+  },
+  {
+   "id": "nsSiriusly",
+   "name": "Siriusly",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 93.12
+  },
+  {
+   "id": "nsSkyline",
+   "name": "Skyline",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.5,
+   "asheville": 72.64
+  },
+  {
+   "id": "nsSphynx",
+   "name": "Sphynx",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsStarWhite",
+   "name": "Star White",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 64.5,
+   "asheville": 64.64
+  },
+  {
+   "id": "nsSteelWool",
+   "name": "Steel Wool",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 72.64
+  },
+  {
+   "id": "sub",
+   "name": "Sublime",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 87.52,
+   "asheville": 100
+  },
+  {
+   "id": "nsSunsetLava",
+   "name": "Sunset Lava",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 40
+  },
+  {
+   "id": "nsSuperUnobtanium",
+   "name": "Super Unobtanium",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsTanSilverCreek",
+   "name": "Tan Silver Creek",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 84.96
+  },
+  {
+   "id": "nsTimber",
+   "name": "Timber",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 76
+  },
+  {
+   "id": "nsTitan",
+   "name": "Titan",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 80
+  },
+  {
+   "id": "nsTransparentGreen",
+   "name": "Transparent Green",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 99.04
+  },
+  {
+   "id": "nsTurboAmethyst",
+   "name": "Turbo Amethyst",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 61.12
+  },
+  {
+   "id": "nsTurboCobalt",
+   "name": "Turbo Cobalt",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 49.6
+  },
+  {
+   "id": "nsTurquesa",
+   "name": "Turquesa",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 89.92
+  },
+  {
+   "id": "nsUnobtanium",
+   "name": "Unobtanium",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 76,
+   "asheville": 76
+  },
+  {
+   "id": "nsUrsa",
+   "name": "Ursa",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 72.48
+  },
+  {
+   "id": "nsViolet",
+   "name": "Violet",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 87.52,
+   "asheville": 87.52
+  },
+  {
+   "id": "nsYellow",
+   "name": "Yellow",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 80
+  },
+  {
+   "id": "gaAcidYellowCrayon",
+   "name": "Acid Yellow Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 66.76
+  },
+  {
+   "id": "gaAmazonBronze",
+   "name": "Amazon Bronze",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 63.29
+  },
+  {
+   "id": "gaBanana",
+   "name": "Banana",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 66.76
+  },
+  {
+   "id": "gaChocolateCrayon",
+   "name": "Chocolate Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 66.76
+  },
+  {
+   "id": "gaPersimmonStrike",
+   "name": "Persimmon Strike",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 62.42
+  },
+  {
+   "id": "gaPurpleLuster",
+   "name": "Purple Luster",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 62.42
+  },
+  {
+   "id": "gaRaindrop",
+   "name": "Raindrop",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 66.76
+  },
+  {
+   "id": "gaSilverStrike4",
+   "name": "Silver Strike-4",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 62.42
+  },
+  {
+   "id": "gaSilverStrike5",
+   "name": "Silver Strike-5",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 63.29
+  },
+  {
+   "id": "gaSingularPassion",
+   "name": "Singular Passion",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 63.29
+  },
+  {
+   "id": "gaTonic",
+   "name": "Tonic",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 66.76
+  },
+  {
+   "id": "gaTriplePassion",
+   "name": "Triple Passion",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 65
+  },
+  {
+   "id": "lg5thElementGreen",
+   "name": "5th Element Green",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgAmberOpal",
+   "name": "Amber Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgAmethystOpal",
+   "name": "Amethyst Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgAmethystRedOpal",
+   "name": "Amethyst Red Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgBillowBlue",
+   "name": "Billow Blue",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgBlueOpal",
+   "name": "Blue Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59
+  },
+  {
+   "id": "lgBlueWavesOpal",
+   "name": "Blue Waves Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgCaine",
+   "name": "Caine",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 52
+  },
+  {
+   "id": "lgDenseAmethystOpal",
+   "name": "Dense Amethyst Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgDenseBlueOpal",
+   "name": "Dense Blue Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 52
+  },
+  {
+   "id": "lgDenseMoonlightWhiteOpal",
+   "name": "Dense Moonlight White Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgDraculaRed",
+   "name": "Dracula Red",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgGaiaGreenOpal",
+   "name": "Gaia Green Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgGarnetOpalStrike",
+   "name": "Garnet Opal Strike",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgGarnetYellowStrike",
+   "name": "Garnet Yellow Strike",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgGoldPinkOpal",
+   "name": "Gold Pink Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 150,
+   "asheville": 120
+  },
+  {
+   "id": "lgGoldenMoonlightOpal",
+   "name": "Golden Moonlight Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgGreenOpal",
+   "name": "Green Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgGreenWavesOpal",
+   "name": "Green Waves Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgHeartoftheOceanOpal",
+   "name": "Heart of the Ocean Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgJiyanRed",
+   "name": "Jiyan Red",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 52
+  },
+  {
+   "id": "lgKleinBlue",
+   "name": "Klein Blue",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgLightAmethystOpal",
+   "name": "Light Amethyst Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgLightBlueOpal",
+   "name": "Light Blue Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgLightStrikingBorealis",
+   "name": "Light Striking Borealis",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgLightYellowGreenOpal",
+   "name": "Light Yellow Green Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgLilithRedOpal",
+   "name": "Lilith Red Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgLuhe",
+   "name": "Luhe",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgMedusaTawnyOpal",
+   "name": "Medusa Tawny Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgMistyGreen",
+   "name": "Misty Green",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgMoonlightWhiteOpal",
+   "name": "Moonlight White Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgMorandiAiryBlueOpal",
+   "name": "Morandi Airy Blue Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgOrangeStorm",
+   "name": "Orange Storm",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgPeachPinkOpal",
+   "name": "Peach Pink Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgPurpleOpal",
+   "name": "Purple Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgPurpleRedOpal",
+   "name": "Purple Red Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 101.96,
+   "asheville": 84.8
+  },
+  {
+   "id": "lgPurplishRedOpal",
+   "name": "Purplish Red Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgRedStorm",
+   "name": "Red Storm",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverAgave",
+   "name": "Silver Agave",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverAmberCyan",
+   "name": "Silver Amber Cyan",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverAmberPurple",
+   "name": "Silver Amber Purple",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59
+  },
+  {
+   "id": "lgSilverBlueStrikingBorealis",
+   "name": "Silver Blue Striking Borealis",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59
+  },
+  {
+   "id": "lgSilverBrownishPurple",
+   "name": "Silver Brownish Purple",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverDuskOpal",
+   "name": "Silver Dusk Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgSilverGrayishPurple",
+   "name": "Silver Grayish Purple",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverLakeGreen",
+   "name": "Silver Lake Green",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverLemon",
+   "name": "Silver Lemon",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgSilverLemonOpal",
+   "name": "Silver Lemon Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgSilverOrangeStrikingBorealis",
+   "name": "Silver Orange Striking Borealis",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverRainbow",
+   "name": "Silver Rainbow",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSilverTransparentPurple",
+   "name": "Silver Transparent Purple",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgSorakaGreenOpal",
+   "name": "Soraka Green Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgSorakaGreenSparkleOpal",
+   "name": "Soraka Green Sparkle Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59
+  },
+  {
+   "id": "lgStrikingBorealis",
+   "name": "Striking Borealis",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59
+  },
+  {
+   "id": "lgStrikingBorealisPurple",
+   "name": "Striking Borealis Purple",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgTaixisiBlueOpal",
+   "name": "Taixisi Blue Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 52
+  },
+  {
+   "id": "lgTransparentGreenOpal",
+   "name": "Transparent Green Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "asheville": 58.88
+  },
+  {
+   "id": "lgVenusDarkSeaBlueOpal",
+   "name": "Venus Dark Sea Blue Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgWormwoodGreen",
+   "name": "Wormwood Green",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 52,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgYellowGreenOpal",
+   "name": "Yellow Green Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "lgYellowStorm",
+   "name": "Yellow Storm",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 59.04
+  },
+  {
+   "id": "lgYitaiGreenOpal",
+   "name": "Yitai Green Opal",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59,
+   "asheville": 58.88
+  },
+  {
+   "id": "moCarmenRed",
+   "name": "Carmen Red",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moHalloween",
+   "name": "Halloween",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 74.75
+  },
+  {
+   "id": "moInfinity",
+   "name": "Infinity",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 74.75
+  },
+  {
+   "id": "moInfinity2",
+   "name": "Infinity 2",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  }
+ ]
+}

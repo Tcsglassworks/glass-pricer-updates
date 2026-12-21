@@ -1,0 +1,29 @@
+name: Check glass prices
+
+on:
+  schedule:
+    - cron: "23 11 * * 1"   # Mondays, 11:23 UTC (early morning on the US East Coast)
+  workflow_dispatch:         # adds a "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+concurrency: prices
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the price checker
+        run: python3 test_pull_prices.py
+      - name: Pull prices
+        run: python3 pull_prices.py
+      - name: Save changes
+        run: |
+          git config user.name "price-checker"
+          git config user.email "price-checker@users.noreply.github.com"
+          git add prices.json report.md
+          git diff --cached --quiet || git commit -m "Glass prices $(date -u +%F)"
+          git push
