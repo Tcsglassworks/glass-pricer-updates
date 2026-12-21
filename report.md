@@ -3,147 +3,265 @@
 ## ABR Imagery
 Read 2664 products and matched 181 of the 184 items we have prices for.
 
-**Changed:**
-- Simax 22 × 1.2: $4.29 to $4.60
-- Simax 24 × 2.5: $9.27 to $9.93
-- Simax 25.4 × 2.4: $9.54 to $10.21
-- Simax 32 × 2: $11.35 to $12.16
-- Simax 32 × 4: $21.07 to $22.57
-- Simax 33 × 4: $21.89 to $23.45
-- Simax 34 × 2.8: $16.50 to $17.67
-- Simax 64 × 2.4: $29.16 to $31.24
-- Simax 65 × 3.2: $39.04 to $41.82
-- Simax 22 mm rod: $18.86 to $20.20
-- Simax 25.4 mm rod: $25.34 to $27.14
-- Absinthe: new to $100.00
-- Alaskan Thunder: $68.00 to $85.00
-- Aurora: $89.65 to $115.00
-- Big Bird: new to $82.00
-- Black Lightning: $70.00 to $90.00
-- Blue Caramel: new to $125.00
-- Blue Exotic: new to $125.00
-- Blue Moon: new to $90.00
-- Blue Spruce: new to $76.00
-- Blue Thunder: $61.00 to $85.00
-- Brillo: new to $76.00
-- Bubblegum: new to $93.00
-- Butterscotch: new to $100.00
-- Canyon Rose: new to $76.00
-- Caramel: $83.60 to $105.00
-- Chanterelle: new to $76.00
-- Cobalt Blue: new to $49.95
-- Dark Amethyst: new to $58.50
-- Dark Blue Amber Purple: $95.72 to $100.00
-- Dark Garnet: new to $95.00
-- Dark Multi: new to $85.00
-- Dark Orange: new to $100.00
-- Dark Ruby: $76.00 to $95.00
-- Deep Sea Blue: new to $61.00
-- Devil's Punch: new to $75.00
-- Double Amber Purple: $150.00 to $125.00
-- English Ivy: new to $90.00
-- Evergreen: new to $76.00
-- Extra Light Yellow: $58.50 to $75.00
-- Galaxy: new to $76.00
-- Gargoyle: new to $76.00
-- Garnet: new to $90.00
-- Ghost: new to $93.00
-- Glacier Blue: new to $64.50
-- Grateful Blue: new to $85.00
-- Green Amber Purple: $150.00 to $125.00
-- Green Exotic: new to $115.00
-- Grizzly: new to $76.00
-- Hydra: new to $93.00
-- Ice Blue: new to $64.50
-- Indigo Aventurine: new to $70.00
-- Irrid: new to $90.00
-- Jet Black: new to $64.50
-- Lavender: $87.52 to $87.50
-- Light Blue Amber Purple: $92.40 to $100.00
-- Light Oregon Grey: new to $72.50
-- Loch Ness: new to $76.00
-- Loki's Lipstick: new to $100.00
-- Maple Syrup: new to $64.50
-- Midnight: new to $76.00
-- Millennium Moss: new to $76.00
-- Mint: new to $70.00
-- Multi: $68.00 to $80.00
-- Mystery Aventurine: new to $90.00
-- Nemo: new to $100.00
-- Nile: new to $125.00
-- Onyx: new to $64.50
-- Opaque Aqua: new to $58.50
-- Orange: new to $100.00
-- Orange Sorbet: new to $76.00
-- Pink: new to $87.50
-- Plum Krazy: $76.00 to $95.00
-- Plum Kush: new to $72.50
-- Pomegranate: new to $90.00
-- Poppy: new to $76.00
-- Purple Lilac: new to $93.00
-- Purple Satin: new to $85.00
-- Red Exotic: new to $115.00
-- Root Beer: new to $95.00
-- Roswell: new to $76.00
-- Ruby Light: new to $80.00
-- Ruby Slippers: new to $95.00
-- Rust: new to $90.00
-- Salted Butter: new to $76.00
-- Silver Amethyst: new to $80.00
-- Silver Aqua: new to $95.00
-- Silver Bullet: $64.50 to $80.00
-- Silver Creek: $61.00 to $85.00
-- Silver Seaweed: new to $95.00
-- Silver Unobtanium: new to $95.00
-- Siriusly: new to $93.00
-- Sphynx: new to $76.00
-- Steel Wool: new to $72.50
-- Sublime: $87.52 to $100.00
-- Super Unobtanium: new to $76.00
-- Tan Silver Creek: new to $85.00
-- Timber: new to $76.00
-- Transparent Green: new to $99.00
-- Turbo Amethyst: new to $61.00
-- Turquesa: new to $90.00
-- Ursa: new to $72.50
-- Violet: $87.52 to $87.50
-- Amethyst Opal: new to $59.00
-- Blue Waves Opal: new to $59.00
-- Caine: new to $52.00
-- Dense Blue Opal: new to $52.00
-- Dense Moonlight White Opal: new to $59.00
-- Gaia Green Opal: new to $59.00
-- Gold Pink Opal: $150.00 to $120.00
-- Jiyan Red: new to $52.00
-- Light Blue Opal: new to $59.00
-- Light Yellow Green Opal: new to $59.00
-- Medusa Tawny Opal: new to $59.00
-- Peach Pink Opal: new to $59.00
-- Purple Opal: new to $59.00
-- Purple Red Opal: $101.96 to $84.95
-- Silver Lemon Opal: new to $59.00
-- Soraka Green Opal: new to $59.00
-- Taixisi Blue Opal: new to $52.00
-- Transparent Green Opal: new to $59.00
-- Infinity: $74.75 to $80.50
+**Not found this time, so the old price was kept:** Experimental Green #5, Jade, Silver Amber Purple
+
+**Color rods the store sells that aren't on our list (115):**
+- Lunar Glass Royal Blue
+- Momka Rod - Alaska Night
+- Momka Rod - Almond Nugget
+- Momka Rod - American Beauty
+- Momka Rod - Amethyst Ice
+- Momka Rod - Antique Beauty
+- Momka Rod - Apache
+- Momka Rod - Aurora Borealis
+- Momka Rod - Aurora Trails
+- Momka Rod - Autumn Leaves
+- Momka Rod - Autumn Swirl
+- Momka Rod - Black Bird
+- Momka Rod - Black Rose
+- Momka Rod - Blue Flambe
+- Momka Rod - Blue Lightning
+- Momka Rod - Blue Reflection
+- Momka Rod - Blue Treasure
+- Momka Rod - Brisk Light Green
+- Momka Rod - Brown Glitter
+- Momka Rod - Caribbean Coral
+- Momka Rod - Challenge Sunflower
+- Momka Rod - Charles Brown
+- Momka Rod - Cherry Blossom
+- Momka Rod - Cherry Brandy
+- Momka Rod - Christmas
+- Momka Rod - Cinnabar
+- Momka Rod - Cirque
+- Momka Rod - Cloud
+- Momka Rod - Cobalt Blue
+- Momka Rod - Cobra Eye
+- Momka Rod - Crystal Blue
+- Momka Rod - Encased Carmen Red
+- Momka Rod - Encased Orange
+- Momka Rod - Encased Sunshine Yellow
+- Momka Rod - Exotic Citrus Grapefruit
+- Momka Rod - Exotic Citrus Yellow
+- Momka Rod - Forget-Me-Not
+- Momka Rod - Gerber Orange
+- Momka Rod - Gerber Pink
+- Momka Rod - Gerber Red
+- Momka Rod - Green Dragon
+- Momka Rod - Green Envy
+- Momka Rod - Green Flambe
+- Momka Rod - Greener Trails
+- Momka Rod - Guacamole
+- Momka Rod - Gypsy Queen
+- Momka Rod - Infinity 3
+- Momka Rod - Ivy Green
+- Momka Rod - Lemon Yellow
+- Momka Rod - Light Purple Haze
+- Momka Rod - Luminous Yellow
+- Momka Rod - Magic Mirror
+- Momka Rod - Marlee
+- Momka Rod - Marlee 2
+- Momka Rod - Martini Olive
+- Momka Rod - Matador
+- Momka Rod - Melba Melange
+- Momka Rod - Moonlight Sonata
+- Momka Rod - Mystic Rose
+- Momka Rod - Obsidian
+- Momka Rod - Orchard Plum
+- Momka Rod - Palitra Orange
+- Momka Rod - Pistachio
+- Momka Rod - Plum Harvest
+- Momka Rod - Pumpkin
+- Momka Rod - Purple Spirit
+- Momka Rod - Purple Thunder
+- Momka Rod - Rainbow Blue
+- Momka Rod - Rhapsody In Blue
+- Momka Rod - Scarlet Pink
+- Momka Rod - Sea Green
+- Momka Rod - Shimmering Blue Emerald
+- Momka Rod - Silky Satin Blue
+- Momka Rod - Silver Aqua
+- Momka Rod - Silver Beach
+- Momka Rod - Silver Dance
+- Momka Rod - Silver Flambe
+- Momka Rod - Silver Pine
+- Momka Rod - Silver Tears
+- Momka Rod - Sparkly Green
+- Momka Rod - Sparkly Thunder
+- Momka Rod - Stormy Weather
+- Momka Rod - Sunset Orange
+- Momka Rod - Sunshine Yellow
+- Momka Rod - Sweetheart
+- Momka Rod - Violet Hue
+- Momka Rod - Violet Medley
+- Momka Rod - Wasabi Green
+- Momka Rod - Whisper Pink
+- Momka Rod - Winter Sky
+- Momka Rod - Yellow Sub
+- Northstar Experimental Rod - Double Light Yellow
+- Northstar Experimental Rod - Double Transparent Yellow
+- Northstar Fat Rod - Light Pomegranate - Firsts
+- Northstar Fat Rod - Periwinkle - Firsts
+- Northstar Fat Rod - Pomegranate - Firsts
+- Northstar Purple Satin Translucent Rod
+- Northstar Rod - Banana Split - Experimental
+- Northstar Rod - Berry Gumboldt - Firsts
+- Northstar Rod - Canary Yellow - Firsts
+- Northstar Rod - Cherry Red - Firsts
+- Northstar Rod - Egyptian White - Firsts
+- Northstar Rod - Experimental Green - Firsts
+- Northstar Rod - Intense Blue-Green - Firsts
+- Northstar Rod - Jade Green - Firsts
+- Northstar Rod - Lava Orange - Firsts
+- Northstar Rod - Luna (UV) - Firsts
+- Northstar Rod - Mauvelous - Firsts
+- Northstar Rod - Ninja Black - Firsts
+- Northstar Rod - Peach - Firsts
+- Northstar Rod - Ruby K - Firsts
+- Northstar Rod - Ruby Red Strike - Firsts
+- Northstar Rod - Turbo Cobalt Blue - Firsts
+- Northstar Rod - Yellow Strike - Firsts
 
 ## Asheville Glass Supply
 Read 199 products and matched 187 of the 198 items we have prices for.
 
+**Not found this time, so the old price was kept:** Aquamania, Big Bird, Dark Amethyst, Double Amber Purple, Loch Ness, Milky Gemini, Opal Skyline, Opalescent Peach, Pastel Porcelain Beige, Persephone, Sunset Lava
+
+**Color rods the store sells that aren't on our list (3):**
+- Exp. #195 Big Bird- Dense Cad. Yellow
+- NS-026 Double AmberPurple Rod
+- Northstar OG one-offs
+
 ## Glass Alchemy
 Read 155 products and matched 12 of the 12 items we have prices for.
 
-**Changed:**
-- Acid Yellow Crayon: $66.76 to $69.00
-- Amazon Bronze: $63.29 to $75.00
-- Banana: $66.76 to $69.00
-- Chocolate Crayon: $66.76 to $69.00
-- Persimmon Strike: $62.42 to $64.00
-- Purple Luster: $62.42 to $63.50
-- Raindrop: $66.76 to $69.00
-- Silver Strike-4: $62.42 to $63.50
-- Silver Strike-5: $63.29 to $69.00
-- Tonic: $66.76 to $69.00
-
 **Big jumps, not applied. Please check these:**
 - Singular Passion: $63.29 to $35.00
+
+**Color rods the store sells that aren't on our list (127):**
+- Abyss
+- Agua Azul, 446
+- Agua Azul, Experimental
+- Agua Mist, 443
+- Alchemy Mint, 441
+- Amazon Lagoon, 587
+- Amazon Night, 987
+- Amber Grass
+- Andromeda, 6585
+- Antidote, 4623
+- Aquamarine, 412
+- Aquatic Carnival, 489
+- Argent Green, 4687
+- Atlantis, 4196
+- Atomic Kumquat, 263
+- Belladonna, 767
+- Beryl, 833
+- Black Violet, 974
+- Blue Dream, 591
+- Blue Dreamingo Lite, 563
+- Blue Violet, 672
+- Brilliant Blue, 592
+- Brozay, 8672
+- Carnelian
+- Chartreuse Crayon, 403
+- Citron, 3090
+- Cobalt Lite, 510
+- Cobalt-1, 511
+- Cobalt-2, 512
+- Cobalt-3, 513
+- Cobalt-4, 514
+- Cobalt-5, 515
+- Cobalt-6, 516
+- Crippy, 4695
+- Dark Atlantis
+- Dew Drop
+- Disco Sparkle, 9958
+- Double Dose, 4625
+- Double Passion, 783
+- Dragon Tears v2
+- Dragon Tears, 5981
+- Dragon's Blood, 1939
+- Dragon's Eye, 4838
+- Dusk, 772
+- Eclipse, 9977
+- Eclipse, 9977 - Transitional
+- Ectoplasm, 4683
+- Electric Flamingo, 163
+- Elixir, 799
+- Ether, 5921
+- Exp. Blue Silver #6
+- Exp. Green Silver #6
+- Experimental Silver #6
+- Glow Stick, 9625
+- Glue Stick, 9623
+- Golden Syrup
+- Grape, 773
+- Guava Strike, 280
+- Half Blood, 1933
+- Halo
+- Haterade, 4693
+- Hot Sauce, 2090
+- Jackpot, 4598
+- Ketchup, 103
+- Kryptonite, 461
+- Kryptonite-2002, 462
+- Lemon Drop, 309
+- Lemon Drop, Old Stock
+- Light Marigold
+- Lime Drop, 409
+- Lime Drop, Old Stock
+- Lipstick Red, 105
+- Mead
+- Mystique, 5924
+- Nightshade, 7672
+- Nimbus, 4126
+- OJ, 203
+- Old Gold
+- Olive Green Crayon, 406
+- Orange Crayon, 204
+- Orange-Red Crayon, 208
+- Ozone, 581
+- Paparazzi, 4595
+- Passion Extreme, 788
+- Pastel Potion, 7925
+- Pastel Serum, 1925
+- Peacock Chameleon, 5486
+- Peacock, 546
+- Plasma, 199
+- Plasma, Old Stock
+- Portland Gray, 9992
+- Portland Green, 4697
+- Potion, 7995
+- Prince, 769
+- Purple Rain, 7692
+- Quicksilver, 381
+- Rasta Gold Crayon, 201
+- Raven, 9749
+- Really Teally, 544
+- Red Crayon, 104
+- Rozay, 1692
+- Sandstorm
+- Sangria, 106
+- Sapphire, 5595
+- Serum, 1995
+- Shamrock, 4494
+- Sienna Brown, 864
+- Silver Magic
+- Silver Potion, 7985
+- Silver Serum, 1985
+- Smoke, 961
+- Sno White, 9995
+- Sour Apple
+- Starry Night, 4585
+- Sunburst Orange, 202
+- Tangie, 209
+- Tequila Sunrise, 2380
+- Terps, 2995
+- Tiger's Eye, 8595
+- Tree Hugger, 4497
+- Turquoise, 445
+- Twilight, 548
+- Ultramarine, 416
+- Unicorn Tears, 1682
+- Walnut, 8475
+- Yellow Crayon, 304
+- Zen, 4920
