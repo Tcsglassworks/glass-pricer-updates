@@ -21,9 +21,11 @@ STORES = {               # store: (name, address, collections to read; "" means 
 }
 # Names the stores write differently from our list
 ALIAS = {"grey": "gray", "unobtainium": "unobtanium", "exp": "experimental", "millenium": "millennium",
-         "gemeni": "gemini", "rootbeer": "root beer", "lokis": "loki s", "seaweed": "sea weed"}
-# Asheville titles that leave out a word we use
-SAME = {"cobalt light": "blue cobalt light", "cobalt dark": "blue cobalt dark", "striking borealis light": "borealis light striking"}
+         "gemeni": "gemini", "rootbeer": "root beer", "amberpurple": "amber purple", "gumboldt": "gumbolt", "lokis": "loki s", "seaweed": "sea weed"}
+# Titles that add or leave out a word we use (words are in A-Z order)
+SAME = {"cobalt light": "blue cobalt light", "cobalt dark": "blue cobalt dark", "canary yellow": "canary", "cherry red": "cherry",
+        "lava orange": "lava", "black ninja": "ninja", "blue cobalt turbo": "cobalt turbo", "green jade": "jade", "luna": "blue luna uv",
+        "big bird cad dense yellow": "big bird"}
 DROP = {"rod", "rods", "first", "firsts", "northstar", "ns", "lunar", "glass", "momka", "momkas", "simax",
         "clear", "tubing", "tube", "boro", "mm", "transitional", "transtional"}
 REJECT = re.compile(r"\b(odds?|2nds?|seconds?|bottom|frit|powder|stringers?|slugs?|sluggers?|sample|pack|jar|"
@@ -201,6 +203,11 @@ def main():
         lost = [i["name"] for i in data["items"] if i.get(store) and i["id"] not in found]
         if lost:
             lines += ["", "**Not found this time, so the old price was kept:** " + ", ".join(lost)]
+            keys = {color_key(n): n for n in lost}
+            for p in products:
+                n = keys.get(color_key(REJECT.sub(" ", p.get("title", ""))))
+                if n and REJECT.search(p["title"]):
+                    lines.append(f"- {n} is only listed as: {p['title']}")
         extra = [p.get("title", "") for p in products if is_color_rod(store, p) and not read_store(store, [p], data["items"])]
         if extra:
             lines += ["", f"**Color rods the store sells that aren't on our list ({len(extra)}):**"] + [f"- {t}" for t in sorted(set(extra))]

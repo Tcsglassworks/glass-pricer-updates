@@ -31,8 +31,11 @@ avl = p.read_store("asheville", [
     P("NS-160 Canyon Rose", ("Default Title", "0.00")),
     P("NS-095 Oregon Gray Rods", ("Default Title", "4.54")),
     P("Lunar Glass Billow Blue EXP59", ("Default Title", "3.69")),
+    P("Exp. #195 Big Bird- Dense Cad. Yellow", ("Default Title", "5.12")),
+    P("NS-098 Loch Ness Odds", ("Default Title", "3.66")),
 ], data["items"])
 assert avl["ap"] == 100 and avl["nsGoldenrod"] == 76 and avl["nsUnobtanium"] == 76 and "nsCanyonRose" not in avl, avl
+assert avl["nsBigBird"] == 5.12 * 16 and avl["nsDoubleAmberPurple"] == 7.81 * 16 and "nsLochNess" not in avl, avl
 assert avl["nsRootBeer"] == 5.93 * 16 and avl["nsOregonGrey"] == 4.54 * 16 and avl["lgBillowBlue"] == 3.69 * 16, avl
 
 ga = p.read_store("maker", [
