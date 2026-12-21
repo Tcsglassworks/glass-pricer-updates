@@ -152,6 +152,13 @@ def read_store(store, products, items):
     return found
 
 
+def is_color_rod(store, p):
+    t, both = p.get("title", ""), f"{p.get('title', '')} {p.get('vendor') or ''}".lower()
+    if REJECT.search(t) or "tub" in t.lower() or "simax" in both or not per_lb(store, p.get("variants", [])):
+        return False
+    return store == "maker" or any(b in both for b in ("northstar", "lunar", "momka")) or bool(re.match(r"\s*(ns|exp)\b", t, re.I))
+
+
 def apply(data, store, found):
     """Update prices in place. Returns (changed, needs_a_look)."""
     changed, odd = [], []
@@ -191,6 +198,12 @@ def main():
         for title, rows in (("Changed", changed), ("Big jumps, not applied. Please check these", odd)):
             if rows:
                 lines += ["", f"**{title}:**"] + [f"- {n}: {'new' if not o else f'${o:.2f}'} to ${p:.2f}" for n, o, p in rows]
+        lost = [i["name"] for i in data["items"] if i.get(store) and i["id"] not in found]
+        if lost:
+            lines += ["", "**Not found this time, so the old price was kept:** " + ", ".join(lost)]
+        extra = [p.get("title", "") for p in products if is_color_rod(store, p) and not read_store(store, [p], data["items"])]
+        if extra:
+            lines += ["", f"**Color rods the store sells that aren't on our list ({len(extra)}):**"] + [f"- {t}" for t in sorted(set(extra))]
         lines.append("")
     if reached:
         data["checked"] = today

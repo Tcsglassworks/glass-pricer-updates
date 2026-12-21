@@ -43,6 +43,9 @@ ga = p.read_store("maker", [
 assert ga["gaTriplePassion"] == 65 and round(ga["gaBanana"], 2) == 66.76, ga
 
 d = copy.deepcopy(data)
+for i in d["items"]:            # fixed prices, so real price changes never affect this check
+    if i["id"] in ("ap", "aur"):
+        i["abr"] = {"ap": 100, "aur": 89.65}[i["id"]]
 changed, odd = p.apply(d, "abr", {"ap": 104, "aur": 9.0})
 item = {i["id"]: i for i in d["items"]}
 assert [c[0] for c in changed] == ["Amber Purple"] and item["ap"]["abr"] == 104 and item["aur"]["abr"] == 89.65 and odd
