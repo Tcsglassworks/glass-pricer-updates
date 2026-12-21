@@ -33,7 +33,7 @@ REJECT = re.compile(r"\b(odds?|2nds?|seconds?|bottom|frit|powder|stringers?|slug
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "glass-price-checker/1.0 (weekly personal price check)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "glass-price-checker/1.0 (monthly personal price check)"})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:

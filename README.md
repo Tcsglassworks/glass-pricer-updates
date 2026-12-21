@@ -4,7 +4,7 @@ The public home for everything a Glass Pricer device downloads.
 
 | File | What it does |
 |---|---|
-| `prices.json` | Glass prices. GitHub checks the stores every Monday and saves changes here |
+| `prices.json` | Glass prices. GitHub checks the stores on the 1st of each month and saves changes here |
 | `report.md` | What the last price check found, once it has run |
 | `firmware/latest.json` | The newest software version. Devices read it at startup and ask before updating. Version 0.0.0 means nothing is out yet |
 
@@ -21,7 +21,7 @@ The public home for everything a Glass Pricer device downloads.
 2. Open the **Actions** tab, pick **Check glass prices** and press **Run workflow**.
 3. When it finishes, open `report.md` to see what it found.
 
-After that it runs by itself every Monday morning. GitHub may pause the schedule if the repository sits unused for a couple of months. If so, press the button on the Actions tab to turn it back on.
+After that it runs by itself on the 1st of each month. To check sooner, press **Run workflow** any time. To change the schedule, edit the `cron` line in `.github/workflows/prices.yml`. GitHub may pause the schedule if the repository sits unused for a couple of months. If so, press the button on the Actions tab to turn it back on.
 
 If you're uploading by hand, include the `.github` folder, because it holds the schedule. If your computer hides it, turn on hidden files (Mac: Command + Shift + period).
 

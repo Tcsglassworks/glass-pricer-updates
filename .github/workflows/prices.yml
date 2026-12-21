@@ -2,7 +2,8 @@ name: Check glass prices
 
 on:
   schedule:
-    - cron: "23 11 * * 1"   # Mondays, 11:23 UTC (early morning on the US East Coast)
+    # minute hour day-of-month month day-of-week, in UTC
+    - cron: "23 11 1 * *"   # the 1st of each month, early morning on the US East Coast
   workflow_dispatch:         # adds a "Run workflow" button on GitHub
     inputs:
       add_new:
