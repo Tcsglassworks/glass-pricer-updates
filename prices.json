@@ -2012,6 +2012,1806 @@
    "type": "color",
    "unit": "lb",
    "abr": 80.5
+  },
+  {
+   "id": "lgRoyalBlue",
+   "name": "Royal Blue",
+   "brand": "lg",
+   "type": "color",
+   "unit": "lb",
+   "abr": 59.0
+  },
+  {
+   "id": "nsPurpleSatinTranslucent",
+   "name": "Purple Satin Translucent",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.0
+  },
+  {
+   "id": "nsRubyRedStrike",
+   "name": "Ruby Red Strike",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 85.0
+  },
+  {
+   "id": "nsYellowStrike",
+   "name": "Yellow Strike",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.0
+  },
+  {
+   "id": "nsExperimentalGreen",
+   "name": "Experimental Green",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 81.5
+  },
+  {
+   "id": "nsMauvelous",
+   "name": "Mauvelous",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.5
+  },
+  {
+   "id": "nsPeach",
+   "name": "Peach",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 127.5
+  },
+  {
+   "id": "nsIntenseBlueGreen",
+   "name": "Intense Blue-Green",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.0
+  },
+  {
+   "id": "nsRubyK",
+   "name": "Ruby K",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.25
+  },
+  {
+   "id": "nsEgyptianWhite",
+   "name": "Egyptian White",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 76.0
+  },
+  {
+   "id": "nsBananaSplit",
+   "name": "Banana Split",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 30.0
+  },
+  {
+   "id": "nsDoubleTransparentYellow",
+   "name": "Double Transparent Yellow",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 30.0
+  },
+  {
+   "id": "nsDoubleLightYellow",
+   "name": "Double Light Yellow",
+   "brand": "ns",
+   "type": "color",
+   "unit": "lb",
+   "abr": 30.0
+  },
+  {
+   "id": "moCobaltBlue",
+   "name": "Cobalt Blue",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 57.5
+  },
+  {
+   "id": "moBlueLightning",
+   "name": "Blue Lightning",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moRainbowBlue",
+   "name": "Rainbow Blue",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moBlueReflection",
+   "name": "Blue Reflection",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moSilkySatinBlue",
+   "name": "Silky Satin Blue",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moCrystalBlue",
+   "name": "Crystal Blue",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 57.5
+  },
+  {
+   "id": "moBlueFlambe",
+   "name": "Blue Flambe",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moWinterSky",
+   "name": "Winter Sky",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moSunshineYellow",
+   "name": "Sunshine Yellow",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moExoticCitrusYellow",
+   "name": "Exotic Citrus Yellow",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 63.25
+  },
+  {
+   "id": "moExoticCitrusGrapefruit",
+   "name": "Exotic Citrus Grapefruit",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moLemonYellow",
+   "name": "Lemon Yellow",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moLuminousYellow",
+   "name": "Luminous Yellow",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moSunsetOrange",
+   "name": "Sunset Orange",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moPumpkin",
+   "name": "Pumpkin",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moGreenFlambe",
+   "name": "Green Flambe",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moSparklyGreen",
+   "name": "Sparkly Green",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.0
+  },
+  {
+   "id": "moShimmeringBlueEmerald",
+   "name": "Shimmering Blue Emerald",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moBriskLightGreen",
+   "name": "Brisk Light Green",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.0
+  },
+  {
+   "id": "moWasabiGreen",
+   "name": "Wasabi Green",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moGuacamole",
+   "name": "Guacamole",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moSeaGreen",
+   "name": "Sea Green",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moMartiniOlive",
+   "name": "Martini Olive",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.0
+  },
+  {
+   "id": "moGreenEnvy",
+   "name": "Green Envy",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moIvyGreen",
+   "name": "Ivy Green",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 63.25
+  },
+  {
+   "id": "moSilverPine",
+   "name": "Silver Pine",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moGreenDragon",
+   "name": "Green Dragon",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moPlumHarvest",
+   "name": "Plum Harvest",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 72.0
+  },
+  {
+   "id": "moBlackRose",
+   "name": "Black Rose",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moObsidian",
+   "name": "Obsidian",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moAlaskaNight",
+   "name": "Alaska Night",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moBlackBird",
+   "name": "Black Bird",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moSilverBeach",
+   "name": "Silver Beach",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moAuroraBorealis",
+   "name": "Aurora Borealis",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moVioletMedley",
+   "name": "Violet Medley",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moCloud",
+   "name": "Cloud",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 63.25
+  },
+  {
+   "id": "moLightPurpleHaze",
+   "name": "Light Purple Haze",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moSilverTears",
+   "name": "Silver Tears",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moAlmondNugget",
+   "name": "Almond Nugget",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moMagicMirror",
+   "name": "Magic Mirror",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moPurpleThunder",
+   "name": "Purple Thunder",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moStormyWeather",
+   "name": "Stormy Weather",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moSilverFlambe",
+   "name": "Silver Flambe",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moWhisperPink",
+   "name": "Whisper Pink",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moCharlesBrown",
+   "name": "Charles Brown",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 63.25
+  },
+  {
+   "id": "moBrownGlitter",
+   "name": "Brown Glitter",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moCinnabar",
+   "name": "Cinnabar",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 63.25
+  },
+  {
+   "id": "moCherryBrandy",
+   "name": "Cherry Brandy",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 69.0
+  },
+  {
+   "id": "moAmericanBeauty",
+   "name": "American Beauty",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moScarletPink",
+   "name": "Scarlet Pink",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moAutumnLeaves",
+   "name": "Autumn Leaves",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moInfinity3",
+   "name": "Infinity 3",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moCirque",
+   "name": "Cirque",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moYellowSub",
+   "name": "Yellow Sub",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moMysticRose",
+   "name": "Mystic Rose",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moGreenerTrails",
+   "name": "Greener Trails",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moAuroraTrails",
+   "name": "Aurora Trails",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moOrchardPlum",
+   "name": "Orchard Plum",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moMarlee2",
+   "name": "Marlee 2",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moMoonlightSonata",
+   "name": "Moonlight Sonata",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moRhapsodyInBlue",
+   "name": "Rhapsody In Blue",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moAutumnSwirl",
+   "name": "Autumn Swirl",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moCaribbeanCoral",
+   "name": "Caribbean Coral",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moVioletHue",
+   "name": "Violet Hue",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moGypsyQueen",
+   "name": "Gypsy Queen",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moBlueTreasure",
+   "name": "Blue Treasure",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moMarlee",
+   "name": "Marlee",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moAmethystIce",
+   "name": "Amethyst Ice",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moChristmas",
+   "name": "Christmas",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moSilverDance",
+   "name": "Silver Dance",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moMatador",
+   "name": "Matador",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 74.75
+  },
+  {
+   "id": "moApache",
+   "name": "Apache",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moSparklyThunder",
+   "name": "Sparkly Thunder",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moSilverAqua",
+   "name": "Silver Aqua",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moChallengeSunflower",
+   "name": "Challenge Sunflower",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moGerberPink",
+   "name": "Gerber Pink",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 86.24
+  },
+  {
+   "id": "moGerberRed",
+   "name": "Gerber Red",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 86.24
+  },
+  {
+   "id": "moAntiqueBeauty",
+   "name": "Antique Beauty",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moCherryBlossom",
+   "name": "Cherry Blossom",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moGerberOrange",
+   "name": "Gerber Orange",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 86.24
+  },
+  {
+   "id": "moForgetMeNot",
+   "name": "Forget-Me-Not",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moPalitraOrange",
+   "name": "Palitra Orange",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 86.25
+  },
+  {
+   "id": "moEncasedCarmenRed",
+   "name": "Encased Carmen Red",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moEncasedSunshineYellow",
+   "name": "Encased Sunshine Yellow",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moEncasedOrange",
+   "name": "Encased Orange",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 80.5
+  },
+  {
+   "id": "moPurpleSpirit",
+   "name": "Purple Spirit",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moMelbaMelange",
+   "name": "Melba Melange",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moSweetheart",
+   "name": "Sweetheart",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moCobraEye",
+   "name": "Cobra Eye",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 92.0
+  },
+  {
+   "id": "moPistachio",
+   "name": "Pistachio",
+   "brand": "mo",
+   "type": "color",
+   "unit": "lb",
+   "abr": 74.74
+  },
+  {
+   "id": "gaKetchup",
+   "name": "Ketchup",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaRedCrayon",
+   "name": "Red Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaLipstickRed",
+   "name": "Lipstick Red",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaSangria",
+   "name": "Sangria",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaElectricFlamingo",
+   "name": "Electric Flamingo",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaUnicornTears",
+   "name": "Unicorn Tears",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaRozay",
+   "name": "Rozay",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaPastelSerum",
+   "name": "Pastel Serum",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaHalfBlood",
+   "name": "Half Blood",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaDragonsBlood",
+   "name": "Dragon's Blood",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaSilverSerum",
+   "name": "Silver Serum",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaPlasma",
+   "name": "Plasma",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaSerum",
+   "name": "Serum",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaRastaGoldCrayon",
+   "name": "Rasta Gold Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaSunburstOrange",
+   "name": "Sunburst Orange",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaOJ",
+   "name": "OJ",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaOrangeCrayon",
+   "name": "Orange Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaOrangeRedCrayon",
+   "name": "Orange-Red Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaTangie",
+   "name": "Tangie",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.0
+  },
+  {
+   "id": "gaHotSauce",
+   "name": "Hot Sauce",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "gaTequilaSunrise",
+   "name": "Tequila Sunrise",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 57.0
+  },
+  {
+   "id": "gaAtomicKumquat",
+   "name": "Atomic Kumquat",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaGuavaStrike",
+   "name": "Guava Strike",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 52.0
+  },
+  {
+   "id": "gaTerps",
+   "name": "Terps",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaYellowCrayon",
+   "name": "Yellow Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaLemonDrop",
+   "name": "Lemon Drop",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaCitron",
+   "name": "Citron",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "gaHalo",
+   "name": "Halo",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 29.0
+  },
+  {
+   "id": "gaQuicksilver",
+   "name": "Quicksilver",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaChartreuseCrayon",
+   "name": "Chartreuse Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaOliveGreenCrayon",
+   "name": "Olive Green Crayon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaLimeDrop",
+   "name": "Lime Drop",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaAquamarine",
+   "name": "Aquamarine",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaNimbus",
+   "name": "Nimbus",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaUltramarine",
+   "name": "Ultramarine",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaAtlantis",
+   "name": "Atlantis",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaAlchemyMint",
+   "name": "Alchemy Mint",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaAguaMist",
+   "name": "Agua Mist",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaTurquoise",
+   "name": "Turquoise",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaAguaAzul",
+   "name": "Agua Azul",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaShamrock",
+   "name": "Shamrock",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaTreeHugger",
+   "name": "Tree Hugger",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaStarryNight",
+   "name": "Starry Night",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 58.0
+  },
+  {
+   "id": "gaPaparazzi",
+   "name": "Paparazzi",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.0
+  },
+  {
+   "id": "gaJackpot",
+   "name": "Jackpot",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.0
+  },
+  {
+   "id": "gaKryptonite",
+   "name": "Kryptonite",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaKryptonite2002",
+   "name": "Kryptonite-2002",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaAntidote",
+   "name": "Antidote",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaDoubleDose",
+   "name": "Double Dose",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaEctoplasm",
+   "name": "Ectoplasm",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaArgentGreen",
+   "name": "Argent Green",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 63.0
+  },
+  {
+   "id": "gaHaterade",
+   "name": "Haterade",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaCrippy",
+   "name": "Crippy",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaPortlandGreen",
+   "name": "Portland Green",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaDragonsEye",
+   "name": "Dragon's Eye",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 49.0
+  },
+  {
+   "id": "gaAquaticCarnival",
+   "name": "Aquatic Carnival",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 76.5
+  },
+  {
+   "id": "gaZen",
+   "name": "Zen",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaCobaltLite",
+   "name": "Cobalt Lite",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 24.75
+  },
+  {
+   "id": "gaCobalt1",
+   "name": "Cobalt-1",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 24.75
+  },
+  {
+   "id": "gaCobalt2",
+   "name": "Cobalt-2",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 24.75
+  },
+  {
+   "id": "gaCobalt3",
+   "name": "Cobalt-3",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 24.75
+  },
+  {
+   "id": "gaCobalt4",
+   "name": "Cobalt-4",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 24.75
+  },
+  {
+   "id": "gaCobalt5",
+   "name": "Cobalt-5",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 24.75
+  },
+  {
+   "id": "gaCobalt6",
+   "name": "Cobalt-6",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 24.75
+  },
+  {
+   "id": "gaReallyTeally",
+   "name": "Really Teally",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaPeacock",
+   "name": "Peacock",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaTwilight",
+   "name": "Twilight",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaPeacockChameleon",
+   "name": "Peacock Chameleon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 61.25
+  },
+  {
+   "id": "gaSapphire",
+   "name": "Sapphire",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.0
+  },
+  {
+   "id": "gaBlueDreamingoLite",
+   "name": "Blue Dreamingo Lite",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaOzone",
+   "name": "Ozone",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaAmazonLagoon",
+   "name": "Amazon Lagoon",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 59.0
+  },
+  {
+   "id": "gaBlueDream",
+   "name": "Blue Dream",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaBrilliantBlue",
+   "name": "Brilliant Blue",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaEther",
+   "name": "Ether",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaMystique",
+   "name": "Mystique",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaDragonTears",
+   "name": "Dragon Tears",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 42.0
+  },
+  {
+   "id": "gaDragonTearsv2",
+   "name": "Dragon Tears v2",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 46.0
+  },
+  {
+   "id": "gaAndromeda",
+   "name": "Andromeda",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 65.0
+  },
+  {
+   "id": "gaBlueViolet",
+   "name": "Blue Violet",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 29.0
+  },
+  {
+   "id": "gaBelladonna",
+   "name": "Belladonna",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaNightshade",
+   "name": "Nightshade",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaPrince",
+   "name": "Prince",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaPurpleRain",
+   "name": "Purple Rain",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaDusk",
+   "name": "Dusk",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 29.0
+  },
+  {
+   "id": "gaGrape",
+   "name": "Grape",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaDoublePassion",
+   "name": "Double Passion",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 57.0
+  },
+  {
+   "id": "gaExperimentalSilver6",
+   "name": "Experimental Silver #6",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 39.0
+  },
+  {
+   "id": "gaPassionExtreme",
+   "name": "Passion Extreme",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 68.0
+  },
+  {
+   "id": "gaPastelPotion",
+   "name": "Pastel Potion",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaSilverPotion",
+   "name": "Silver Potion",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaElixir",
+   "name": "Elixir",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaPotion",
+   "name": "Potion",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaBeryl",
+   "name": "Beryl",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaWalnut",
+   "name": "Walnut",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaTigersEye",
+   "name": "Tiger's Eye",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.0
+  },
+  {
+   "id": "gaSiennaBrown",
+   "name": "Sienna Brown",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaBrozay",
+   "name": "Brozay",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaSmoke",
+   "name": "Smoke",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.5
+  },
+  {
+   "id": "gaGlueStick",
+   "name": "Glue Stick",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaGlowStick",
+   "name": "Glow Stick",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 84.0
+  },
+  {
+   "id": "gaBlackViolet",
+   "name": "Black Violet",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 29.0
+  },
+  {
+   "id": "gaRaven",
+   "name": "Raven",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 29.0
+  },
+  {
+   "id": "gaAmazonNight",
+   "name": "Amazon Night",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaDiscoSparkle",
+   "name": "Disco Sparkle",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaEclipse",
+   "name": "Eclipse",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 29.0
+  },
+  {
+   "id": "gaPortlandGray",
+   "name": "Portland Gray",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 41.25
+  },
+  {
+   "id": "gaSnoWhite",
+   "name": "Sno White",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.0
+  },
+  {
+   "id": "gaAbyss",
+   "name": "Abyss",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 29.0
+  },
+  {
+   "id": "gaExpBlueSilver6",
+   "name": "Exp. Blue Silver #6",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 39.0
+  },
+  {
+   "id": "gaSandstorm",
+   "name": "Sandstorm",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 69.0
+  },
+  {
+   "id": "gaDewDrop",
+   "name": "Dew Drop",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 52.0
+  },
+  {
+   "id": "gaLightMarigold",
+   "name": "Light Marigold",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 32.25
+  },
+  {
+   "id": "gaSourApple",
+   "name": "Sour Apple",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 28.5
+  },
+  {
+   "id": "gaMead",
+   "name": "Mead",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 38.0
+  },
+  {
+   "id": "gaAmberGrass",
+   "name": "Amber Grass",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 40.0
+  },
+  {
+   "id": "gaDarkAtlantis",
+   "name": "Dark Atlantis",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 63.0
+  },
+  {
+   "id": "gaSilverMagic",
+   "name": "Silver Magic",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 63.5
+  },
+  {
+   "id": "gaGoldenSyrup",
+   "name": "Golden Syrup",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.0
+  },
+  {
+   "id": "gaCarnelian",
+   "name": "Carnelian",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 44.5
+  },
+  {
+   "id": "gaOldGold",
+   "name": "Old Gold",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 32.0
+  },
+  {
+   "id": "gaExpGreenSilver6",
+   "name": "Exp. Green Silver #6",
+   "brand": "ga",
+   "type": "color",
+   "unit": "lb",
+   "maker": 39.0
   }
  ]
 }
