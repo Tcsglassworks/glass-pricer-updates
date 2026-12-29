@@ -1,78 +1,177 @@
 {
- "updated": "2026-12-21",
- "checked": "2026-12-21",
+ "updated": "2026-12-28",
+ "checked": "2026-12-28",
  "items": [
   {
-   "id": "t22",
-   "name": "Simax 22 × 1.2",
+   "id": "r3mm",
+   "name": "Simax 3 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 4.6
+   "abr": 0.4,
+   "asheville": 0.31
   },
   {
-   "id": "t24",
-   "name": "Simax 24 × 2.5",
+   "id": "r4mm",
+   "name": "Simax 4 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 9.93
+   "abr": 0.7,
+   "asheville": 0.54
   },
   {
-   "id": "t254",
-   "name": "Simax 25.4 × 2.4",
+   "id": "r5mm",
+   "name": "Simax 5 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 10.21
+   "abr": 1.11,
+   "asheville": 0.84
   },
   {
-   "id": "t322",
-   "name": "Simax 32 × 2",
+   "id": "r6mm",
+   "name": "Simax 6 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 12.16
+   "abr": 1.59,
+   "asheville": 1.23
   },
   {
-   "id": "t324",
-   "name": "Simax 32 × 4",
+   "id": "r7mm",
+   "name": "Simax 7 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 22.57
+   "abr": 2.18,
+   "asheville": 1.67
   },
   {
-   "id": "t33",
-   "name": "Simax 33 × 4",
+   "id": "r8mm",
+   "name": "Simax 8 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 23.45
+   "abr": 2.81,
+   "asheville": 2.16
   },
   {
-   "id": "t342",
-   "name": "Simax 34 × 2.8",
+   "id": "r9mm",
+   "name": "Simax 9 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 17.67
+   "abr": 3.58,
+   "asheville": 2.76
   },
   {
-   "id": "t64",
-   "name": "Simax 64 × 2.4",
+   "id": "r10mm",
+   "name": "Simax 10 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 31.24
+   "abr": 4.4,
+   "asheville": 3.38
   },
   {
-   "id": "t653",
-   "name": "Simax 65 × 3.2",
+   "id": "r11mm",
+   "name": "Simax 11 mm rod",
    "brand": "simax",
-   "type": "tube",
+   "type": "clear",
    "unit": "length",
-   "abr": 41.82
+   "abr": 5.33,
+   "asheville": 4.1
+  },
+  {
+   "id": "r12mm",
+   "name": "Simax 12 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 6.32,
+   "asheville": 4.86
+  },
+  {
+   "id": "r12.7mm",
+   "name": "Simax 12.7 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 7.08,
+   "asheville": 5.45
+  },
+  {
+   "id": "r13mm",
+   "name": "Simax 13 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 7.58,
+   "asheville": 5.72
+  },
+  {
+   "id": "r14mm",
+   "name": "Simax 14 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 8.64,
+   "asheville": 6.64
+  },
+  {
+   "id": "r15mm",
+   "name": "Simax 15 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 10.59,
+   "asheville": 7.62
+  },
+  {
+   "id": "r15.9mm",
+   "name": "Simax 15.9 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 11.09,
+   "asheville": 8.53
+  },
+  {
+   "id": "r16mm",
+   "name": "Simax 16 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 11.3,
+   "asheville": 8.69
+  },
+  {
+   "id": "r18mm",
+   "name": "Simax 18 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 13.56,
+   "asheville": 10.43
+  },
+  {
+   "id": "r19mm",
+   "name": "Simax 19 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 15.14,
+   "asheville": 11.59
+  },
+  {
+   "id": "r20mm",
+   "name": "Simax 20 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 16.75,
+   "asheville": 12.89
   },
   {
    "id": "r22",
@@ -80,7 +179,17 @@
    "brand": "simax",
    "type": "clear",
    "unit": "length",
-   "abr": 20.2
+   "abr": 20.2,
+   "asheville": 15.54
+  },
+  {
+   "id": "r24mm",
+   "name": "Simax 24 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 24.1,
+   "asheville": 18.54
   },
   {
    "id": "r25",
@@ -88,7 +197,2955 @@
    "brand": "simax",
    "type": "clear",
    "unit": "length",
-   "abr": 27.14
+   "abr": 27.14,
+   "asheville": 20.88
+  },
+  {
+   "id": "r26mm",
+   "name": "Simax 26 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 28.33,
+   "asheville": 21.79
+  },
+  {
+   "id": "r28mm",
+   "name": "Simax 28 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 32.67,
+   "asheville": 25.13
+  },
+  {
+   "id": "r30mm",
+   "name": "Simax 30 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 37.88,
+   "asheville": 29.14
+  },
+  {
+   "id": "r31.7mm",
+   "name": "Simax 31.7 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 49.6,
+   "asheville": 38.16
+  },
+  {
+   "id": "r38.1mm",
+   "name": "Simax 38.1 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 71.73,
+   "asheville": 55.18
+  },
+  {
+   "id": "r44mm",
+   "name": "Simax 44 mm rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "abr": 95.16,
+   "asheville": 73.2
+  },
+  {
+   "id": "rfl6x3.2",
+   "name": "Simax 6 × 3.2 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 1.12
+  },
+  {
+   "id": "rfl8x4.2",
+   "name": "Simax 8 × 4.2 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 1.46
+  },
+  {
+   "id": "rfl10x5.3",
+   "name": "Simax 10 × 5.3 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 2.35,
+   "asheville": 1.8
+  },
+  {
+   "id": "rfl11x5",
+   "name": "Simax 11 × 5 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 2.48
+  },
+  {
+   "id": "rfl11x5.8",
+   "name": "Simax 11 × 5.8 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 2.8
+  },
+  {
+   "id": "rfl12x5.4",
+   "name": "Simax 12 × 5.4 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 2.9
+  },
+  {
+   "id": "rfl12x6.4",
+   "name": "Simax 12 × 6.4 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 3.37
+  },
+  {
+   "id": "rfl13x5.8",
+   "name": "Simax 13 × 5.8 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 3.4
+  },
+  {
+   "id": "rfl13x6.9",
+   "name": "Simax 13 × 6.9 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 3.92
+  },
+  {
+   "id": "rfl14x6.3",
+   "name": "Simax 14 × 6.3 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 3.99
+  },
+  {
+   "id": "rfl15x6.7",
+   "name": "Simax 15 × 6.7 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 4.58
+  },
+  {
+   "id": "rfl16x7.1",
+   "name": "Simax 16 × 7.1 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 5.17,
+   "asheville": 3.98
+  },
+  {
+   "id": "rfl17x7.5",
+   "name": "Simax 17 × 7.5 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 6.03
+  },
+  {
+   "id": "rfl18x8",
+   "name": "Simax 18 × 8 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 6.74
+  },
+  {
+   "id": "rfl20x8",
+   "name": "Simax 20 × 8 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 7.24
+  },
+  {
+   "id": "rfl38x9.8",
+   "name": "Simax 38 × 9.8 flat rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "flat",
+   "abr": 20.75
+  },
+  {
+   "id": "rha8mm",
+   "name": "Simax 8 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 1.38
+  },
+  {
+   "id": "rha9mm",
+   "name": "Simax 9 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 1.71
+  },
+  {
+   "id": "rha10mm",
+   "name": "Simax 10 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 2.18
+  },
+  {
+   "id": "rha11mm",
+   "name": "Simax 11 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 2.64
+  },
+  {
+   "id": "rha12mm",
+   "name": "Simax 12 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 3.07
+  },
+  {
+   "id": "rha13mm",
+   "name": "Simax 13 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 3.58,
+   "asheville": 2.75
+  },
+  {
+   "id": "rha14mm",
+   "name": "Simax 14 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 4.3
+  },
+  {
+   "id": "rha15mm",
+   "name": "Simax 15 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 4.97
+  },
+  {
+   "id": "rha16mm",
+   "name": "Simax 16 mm half round rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "half",
+   "abr": 5.36,
+   "asheville": 4.12
+  },
+  {
+   "id": "rre4x5.4",
+   "name": "Simax 4 × 5.4 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 1.22
+  },
+  {
+   "id": "rre5x6.7",
+   "name": "Simax 5 × 6.7 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 2.81
+  },
+  {
+   "id": "rre6x8",
+   "name": "Simax 6 × 8 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 5.35
+  },
+  {
+   "id": "rre7x9.4",
+   "name": "Simax 7 × 9.4 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 5.18
+  },
+  {
+   "id": "rre8x10.8",
+   "name": "Simax 8 × 10.8 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 6.84
+  },
+  {
+   "id": "rre9x12",
+   "name": "Simax 9 × 12 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 6.28
+  },
+  {
+   "id": "rre10x13.2",
+   "name": "Simax 10 × 13.2 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 9.73
+  },
+  {
+   "id": "rre11x14.6",
+   "name": "Simax 11 × 14.6 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 10.14
+  },
+  {
+   "id": "rre12x16",
+   "name": "Simax 12 × 16 rectangular rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "rect",
+   "abr": 13.04
+  },
+  {
+   "id": "rtr6mm",
+   "name": "Simax 6 mm triangle rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "triangle",
+   "abr": 1.08
+  },
+  {
+   "id": "rtr7mm",
+   "name": "Simax 7 mm triangle rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "triangle",
+   "abr": 1.48
+  },
+  {
+   "id": "rtr8mm",
+   "name": "Simax 8 mm triangle rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "triangle",
+   "abr": 1.91
+  },
+  {
+   "id": "rtr9mm",
+   "name": "Simax 9 mm triangle rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "triangle",
+   "abr": 2.43,
+   "asheville": 1.86
+  },
+  {
+   "id": "rtr10mm",
+   "name": "Simax 10 mm triangle rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "triangle",
+   "abr": 3.06
+  },
+  {
+   "id": "rtr11mm",
+   "name": "Simax 11 mm triangle rod",
+   "brand": "simax",
+   "type": "clear",
+   "unit": "length",
+   "shape": "triangle",
+   "abr": 3.69,
+   "asheville": 2.83
+  },
+  {
+   "id": "t4x0.8",
+   "name": "Simax 4 × 0.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 0.48,
+   "asheville": 0.36
+  },
+  {
+   "id": "t5x0.8",
+   "name": "Simax 5 × 0.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 0.62,
+   "asheville": 0.47
+  },
+  {
+   "id": "t6x1",
+   "name": "Simax 6 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 0.93,
+   "asheville": 0.71
+  },
+  {
+   "id": "t6x1.5",
+   "name": "Simax 6 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.25,
+   "asheville": 0.96
+  },
+  {
+   "id": "t6.35x1.2",
+   "name": "Simax 6.35 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.04,
+   "asheville": 0.79
+  },
+  {
+   "id": "t7x1",
+   "name": "Simax 7 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.11,
+   "asheville": 0.84
+  },
+  {
+   "id": "t7x1.5",
+   "name": "Simax 7 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.53,
+   "asheville": 1.17
+  },
+  {
+   "id": "t8x1",
+   "name": "Simax 8 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.3,
+   "asheville": 1.0
+  },
+  {
+   "id": "t8x1.5",
+   "name": "Simax 8 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.8,
+   "asheville": 1.38
+  },
+  {
+   "id": "t8x2",
+   "name": "Simax 8 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.04
+  },
+  {
+   "id": "t9x1",
+   "name": "Simax 9 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.48,
+   "asheville": 1.13
+  },
+  {
+   "id": "t9x1.5",
+   "name": "Simax 9 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.09,
+   "asheville": 1.6
+  },
+  {
+   "id": "t9.53x2",
+   "name": "Simax 9.53 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.79,
+   "asheville": 2.17
+  },
+  {
+   "id": "t10x1",
+   "name": "Simax 10 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.68,
+   "asheville": 1.29
+  },
+  {
+   "id": "t10x1.5",
+   "name": "Simax 10 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.37,
+   "asheville": 1.82
+  },
+  {
+   "id": "t10x2.2",
+   "name": "Simax 10 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.17,
+   "asheville": 2.43
+  },
+  {
+   "id": "t10x3.5",
+   "name": "Simax 10 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.22,
+   "asheville": 3.24
+  },
+  {
+   "id": "t11x1",
+   "name": "Simax 11 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 1.85,
+   "asheville": 1.42
+  },
+  {
+   "id": "t11x1.5",
+   "name": "Simax 11 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.65,
+   "asheville": 2.03
+  },
+  {
+   "id": "t11x2.2",
+   "name": "Simax 11 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.59,
+   "asheville": 2.76
+  },
+  {
+   "id": "t12x1",
+   "name": "Simax 12 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.04
+  },
+  {
+   "id": "t12x1.5",
+   "name": "Simax 12 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.92,
+   "asheville": 2.25
+  },
+  {
+   "id": "t12x2.2",
+   "name": "Simax 12 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.99,
+   "asheville": 3.06
+  },
+  {
+   "id": "t12x3.5",
+   "name": "Simax 12 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 5.51,
+   "asheville": 4.23
+  },
+  {
+   "id": "t12.7x1.6",
+   "name": "Simax 12.7 × 1.6",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.28,
+   "asheville": 2.52
+  },
+  {
+   "id": "t12.7x2.4",
+   "name": "Simax 12.7 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.8,
+   "asheville": 3.69
+  },
+  {
+   "id": "t13x1",
+   "name": "Simax 13 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.22,
+   "asheville": 1.7
+  },
+  {
+   "id": "t13x1.5",
+   "name": "Simax 13 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.2,
+   "asheville": 2.45
+  },
+  {
+   "id": "t13x2.2",
+   "name": "Simax 13 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.41,
+   "asheville": 3.39
+  },
+  {
+   "id": "t14x1",
+   "name": "Simax 14 × 1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 2.42,
+   "asheville": 1.85
+  },
+  {
+   "id": "t14x1.5",
+   "name": "Simax 14 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.47,
+   "asheville": 2.66
+  },
+  {
+   "id": "t14x2.2",
+   "name": "Simax 14 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.81,
+   "asheville": 3.7
+  },
+  {
+   "id": "t15x1.2",
+   "name": "Simax 15 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.05,
+   "asheville": 2.35
+  },
+  {
+   "id": "t15x1.8",
+   "name": "Simax 15 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.42,
+   "asheville": 3.4
+  },
+  {
+   "id": "t15x2.5",
+   "name": "Simax 15 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 5.79,
+   "asheville": 4.45
+  },
+  {
+   "id": "t15.9x1.6",
+   "name": "Simax 15.9 × 1.6",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.25,
+   "asheville": 3.27
+  },
+  {
+   "id": "t15.9x2.4",
+   "name": "Simax 15.9 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.0,
+   "asheville": 4.61
+  },
+  {
+   "id": "t16x1.2",
+   "name": "Simax 16 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.31,
+   "asheville": 2.53
+  },
+  {
+   "id": "t16x1.8",
+   "name": "Simax 16 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.74,
+   "asheville": 3.65
+  },
+  {
+   "id": "t16x2.5",
+   "name": "Simax 16 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.25,
+   "asheville": 4.81
+  },
+  {
+   "id": "t16x3.5",
+   "name": "Simax 16 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 8.08,
+   "asheville": 6.21
+  },
+  {
+   "id": "t17x1.2",
+   "name": "Simax 17 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.52,
+   "asheville": 2.49
+  },
+  {
+   "id": "t17x1.8",
+   "name": "Simax 17 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 5.09,
+   "asheville": 3.9
+  },
+  {
+   "id": "t17x2.5",
+   "name": "Simax 17 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.7,
+   "asheville": 4.81
+  },
+  {
+   "id": "t18x1.2",
+   "name": "Simax 18 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.72,
+   "asheville": 2.85
+  },
+  {
+   "id": "t18x1.8",
+   "name": "Simax 18 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 5.38,
+   "asheville": 4.13
+  },
+  {
+   "id": "t18x2.5",
+   "name": "Simax 18 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 7.19,
+   "asheville": 5.53
+  },
+  {
+   "id": "t19x1.2",
+   "name": "Simax 19 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 3.93,
+   "asheville": 3.02
+  },
+  {
+   "id": "t19x1.8",
+   "name": "Simax 19 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 5.72,
+   "asheville": 4.4
+  },
+  {
+   "id": "t19x2.5",
+   "name": "Simax 19 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 7.63,
+   "asheville": 5.86
+  },
+  {
+   "id": "t19x3.2",
+   "name": "Simax 19 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.34,
+   "asheville": 7.18
+  },
+  {
+   "id": "t20x1.2",
+   "name": "Simax 20 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.17,
+   "asheville": 3.2
+  },
+  {
+   "id": "t20x1.8",
+   "name": "Simax 20 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.07,
+   "asheville": 4.67
+  },
+  {
+   "id": "t20x2.5",
+   "name": "Simax 20 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 8.09,
+   "asheville": 6.21
+  },
+  {
+   "id": "t20x4",
+   "name": "Simax 20 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 11.83,
+   "asheville": 9.09
+  },
+  {
+   "id": "t22",
+   "name": "Simax 22 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 4.6,
+   "asheville": 3.53
+  },
+  {
+   "id": "t22x1.5",
+   "name": "Simax 22 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 5.67,
+   "asheville": 4.36
+  },
+  {
+   "id": "t22x1.8",
+   "name": "Simax 22 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.75,
+   "asheville": 5.19
+  },
+  {
+   "id": "t22x2.5",
+   "name": "Simax 22 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.0,
+   "asheville": 6.92
+  },
+  {
+   "id": "t22x3",
+   "name": "Simax 22 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 10.57,
+   "asheville": 8.13
+  },
+  {
+   "id": "t22.2x3.2",
+   "name": "Simax 22.2 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 10.42,
+   "asheville": 8.01
+  },
+  {
+   "id": "t24x1.2",
+   "name": "Simax 24 × 1.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 5.09,
+   "asheville": 3.9
+  },
+  {
+   "id": "t24x1.8",
+   "name": "Simax 24 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 7.39,
+   "asheville": 5.68
+  },
+  {
+   "id": "t24",
+   "name": "Simax 24 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.93,
+   "asheville": 7.63
+  },
+  {
+   "id": "t25x1.5",
+   "name": "Simax 25 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.51,
+   "asheville": 5.0
+  },
+  {
+   "id": "t254",
+   "name": "Simax 25.4 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 10.21,
+   "asheville": 7.48
+  },
+  {
+   "id": "t25.4x4",
+   "name": "Simax 25.4 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 17.33,
+   "asheville": 13.33
+  },
+  {
+   "id": "t26x1.4",
+   "name": "Simax 26 × 1.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.36,
+   "asheville": 4.88
+  },
+  {
+   "id": "t26x2",
+   "name": "Simax 26 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 8.85,
+   "asheville": 6.81
+  },
+  {
+   "id": "t26x2.8",
+   "name": "Simax 26 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 12.03,
+   "asheville": 9.25
+  },
+  {
+   "id": "t28x1.4",
+   "name": "Simax 28 × 1.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 6.9,
+   "asheville": 5.3
+  },
+  {
+   "id": "t28x1.5",
+   "name": "Simax 28 × 1.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 7.4,
+   "asheville": 5.69
+  },
+  {
+   "id": "t28x2",
+   "name": "Simax 28 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.65,
+   "asheville": 7.42
+  },
+  {
+   "id": "t28x2.8",
+   "name": "Simax 28 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 13.03,
+   "asheville": 10.02
+  },
+  {
+   "id": "t28x4",
+   "name": "Simax 28 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 17.71,
+   "asheville": 13.62
+  },
+  {
+   "id": "t30x1.4",
+   "name": "Simax 30 × 1.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 8.12,
+   "asheville": 6.24
+  },
+  {
+   "id": "t30x2",
+   "name": "Simax 30 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 11.33,
+   "asheville": 8.7
+  },
+  {
+   "id": "t30x2.8",
+   "name": "Simax 30 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 15.39,
+   "asheville": 11.83
+  },
+  {
+   "id": "t30x4",
+   "name": "Simax 30 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 21.04,
+   "asheville": 16.18
+  },
+  {
+   "id": "t31.7x2.4",
+   "name": "Simax 31.7 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 14.19,
+   "asheville": 10.91
+  },
+  {
+   "id": "t31.7x4",
+   "name": "Simax 31.7 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 22.36,
+   "asheville": 17.2
+  },
+  {
+   "id": "t32x1.4",
+   "name": "Simax 32 × 1.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 8.69,
+   "asheville": 6.68
+  },
+  {
+   "id": "t32x1.8",
+   "name": "Simax 32 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 11.0,
+   "asheville": 8.46
+  },
+  {
+   "id": "t322",
+   "name": "Simax 32 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 12.16,
+   "asheville": 9.34
+  },
+  {
+   "id": "t32x2.8",
+   "name": "Simax 32 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 16.54,
+   "asheville": 12.72
+  },
+  {
+   "id": "t324",
+   "name": "Simax 32 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 22.57,
+   "asheville": 17.36
+  },
+  {
+   "id": "t33",
+   "name": "Simax 33 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 23.45,
+   "asheville": 18.04
+  },
+  {
+   "id": "t34x1.4",
+   "name": "Simax 34 × 1.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.26,
+   "asheville": 7.12
+  },
+  {
+   "id": "t34x2",
+   "name": "Simax 34 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 12.98,
+   "asheville": 9.98
+  },
+  {
+   "id": "t342",
+   "name": "Simax 34 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 17.67,
+   "asheville": 13.59
+  },
+  {
+   "id": "t35x2",
+   "name": "Simax 35 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 13.35,
+   "asheville": 10.26
+  },
+  {
+   "id": "t36x1.4",
+   "name": "Simax 36 × 1.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 9.74,
+   "asheville": 7.49
+  },
+  {
+   "id": "t36x2",
+   "name": "Simax 36 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 13.71,
+   "asheville": 10.54
+  },
+  {
+   "id": "t36x2.8",
+   "name": "Simax 36 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 18.76,
+   "asheville": 14.42
+  },
+  {
+   "id": "t36x4",
+   "name": "Simax 36 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 25.86,
+   "asheville": 19.89
+  },
+  {
+   "id": "t38x1.4",
+   "name": "Simax 38 × 1.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 10.34,
+   "asheville": 7.95
+  },
+  {
+   "id": "t38x2",
+   "name": "Simax 38 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 14.55,
+   "asheville": 11.19
+  },
+  {
+   "id": "t38x2.8",
+   "name": "Simax 38 × 2.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 19.96,
+   "asheville": 15.35
+  },
+  {
+   "id": "t38.1x2.4",
+   "name": "Simax 38.1 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 17.31,
+   "asheville": 13.32
+  },
+  {
+   "id": "t38.1x4",
+   "name": "Simax 38.1 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 27.53,
+   "asheville": 21.18
+  },
+  {
+   "id": "t40x1.6",
+   "name": "Simax 40 × 1.6",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 12.38,
+   "asheville": 9.52
+  },
+  {
+   "id": "t40x2.3",
+   "name": "Simax 40 × 2.3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 17.55,
+   "asheville": 13.49
+  },
+  {
+   "id": "t40x3.2",
+   "name": "Simax 40 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 23.8,
+   "asheville": 18.3
+  },
+  {
+   "id": "t40x5",
+   "name": "Simax 40 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 35.49,
+   "asheville": 27.3
+  },
+  {
+   "id": "t41x2",
+   "name": "Simax 41 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 15.75,
+   "asheville": 12.11
+  },
+  {
+   "id": "t42x1.6",
+   "name": "Simax 42 × 1.6",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 13.11,
+   "asheville": 10.07
+  },
+  {
+   "id": "t42x2.3",
+   "name": "Simax 42 × 2.3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 18.51,
+   "asheville": 14.23
+  },
+  {
+   "id": "t42x3.2",
+   "name": "Simax 42 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 25.13,
+   "asheville": 19.32
+  },
+  {
+   "id": "t44x1.6",
+   "name": "Simax 44 × 1.6",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 13.71,
+   "asheville": 10.54
+  },
+  {
+   "id": "t44x2.3",
+   "name": "Simax 44 × 2.3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 19.36,
+   "asheville": 14.88
+  },
+  {
+   "id": "t44x3.2",
+   "name": "Simax 44 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 26.45,
+   "asheville": 20.34
+  },
+  {
+   "id": "t44x4.8",
+   "name": "Simax 44 × 4.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 38.05,
+   "asheville": 29.26
+  },
+  {
+   "id": "t44.4x4",
+   "name": "Simax 44.4 × 4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 32.7,
+   "asheville": 25.15
+  },
+  {
+   "id": "t45x2",
+   "name": "Simax 45 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 18.26,
+   "asheville": 14.04
+  },
+  {
+   "id": "t45x4.8",
+   "name": "Simax 45 × 4.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 39.49,
+   "asheville": 35.04
+  },
+  {
+   "id": "t45x5",
+   "name": "Simax 45 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "asheville": 35.04
+  },
+  {
+   "id": "t46x1.6",
+   "name": "Simax 46 × 1.6",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 15.11,
+   "asheville": 11.62
+  },
+  {
+   "id": "t46x2.3",
+   "name": "Simax 46 × 2.3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 21.29,
+   "asheville": 16.37
+  },
+  {
+   "id": "t46x3.2",
+   "name": "Simax 46 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 28.97,
+   "asheville": 22.28
+  },
+  {
+   "id": "t46x4.8",
+   "name": "Simax 46 × 4.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 41.87,
+   "asheville": 32.21
+  },
+  {
+   "id": "t48x1.6",
+   "name": "Simax 48 × 1.6",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 15.67,
+   "asheville": 12.05
+  },
+  {
+   "id": "t48x2.3",
+   "name": "Simax 48 × 2.3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 22.17,
+   "asheville": 17.05
+  },
+  {
+   "id": "t48x3.2",
+   "name": "Simax 48 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 30.45,
+   "asheville": 23.42
+  },
+  {
+   "id": "t50x1.8",
+   "name": "Simax 50 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 18.31,
+   "asheville": 14.08
+  },
+  {
+   "id": "t50x2.5",
+   "name": "Simax 50 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 25.19,
+   "asheville": 19.37
+  },
+  {
+   "id": "t50x3.5",
+   "name": "Simax 50 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 25.86,
+   "asheville": 26.52
+  },
+  {
+   "id": "t50x5",
+   "name": "Simax 50 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 47.7,
+   "asheville": 36.69
+  },
+  {
+   "id": "t50x7",
+   "name": "Simax 50 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 66.73,
+   "asheville": 51.32
+  },
+  {
+   "id": "t50.8x3.2",
+   "name": "Simax 50.8 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 32.24,
+   "asheville": 24.8
+  },
+  {
+   "id": "t50.8x4.8",
+   "name": "Simax 50.8 × 4.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 46.74,
+   "asheville": 35.95
+  },
+  {
+   "id": "t51x2",
+   "name": "Simax 51 × 2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 20.82,
+   "asheville": 16.02
+  },
+  {
+   "id": "t52x1.8",
+   "name": "Simax 52 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 19.14,
+   "asheville": 14.72
+  },
+  {
+   "id": "t52x2.5",
+   "name": "Simax 52 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 26.2,
+   "asheville": 20.15
+  },
+  {
+   "id": "t52x3.5",
+   "name": "Simax 52 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 36.05,
+   "asheville": 27.73
+  },
+  {
+   "id": "t54x1.8",
+   "name": "Simax 54 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 19.93,
+   "asheville": 15.33
+  },
+  {
+   "id": "t54x2.5",
+   "name": "Simax 54 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 27.32,
+   "asheville": 21.01
+  },
+  {
+   "id": "t54x3.5",
+   "name": "Simax 54 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 37.39,
+   "asheville": 28.76
+  },
+  {
+   "id": "t55x5",
+   "name": "Simax 55 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 52.85,
+   "asheville": 40.64
+  },
+  {
+   "id": "t56x1.8",
+   "name": "Simax 56 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 20.66,
+   "asheville": 15.88
+  },
+  {
+   "id": "t56x2.5",
+   "name": "Simax 56 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 28.38,
+   "asheville": 21.83
+  },
+  {
+   "id": "t56x3.5",
+   "name": "Simax 56 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 38.96,
+   "asheville": 29.96
+  },
+  {
+   "id": "t57x2.4",
+   "name": "Simax 57 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 27.71,
+   "asheville": 21.31
+  },
+  {
+   "id": "t57.1x3.2",
+   "name": "Simax 57.1 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 36.78,
+   "asheville": 28.28
+  },
+  {
+   "id": "t57.1x4.8",
+   "name": "Simax 57.1 × 4.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 53.4,
+   "asheville": 41.08
+  },
+  {
+   "id": "t58x1.8",
+   "name": "Simax 58 × 1.8",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 21.5,
+   "asheville": 16.53
+  },
+  {
+   "id": "t58x2.5",
+   "name": "Simax 58 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 29.39,
+   "asheville": 22.6
+  },
+  {
+   "id": "t58x3.5",
+   "name": "Simax 58 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 40.31,
+   "asheville": 31.0
+  },
+  {
+   "id": "t60x2.2",
+   "name": "Simax 60 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 26.87,
+   "asheville": 20.66
+  },
+  {
+   "id": "t60x3.2",
+   "name": "Simax 60 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 38.46,
+   "asheville": 29.58
+  },
+  {
+   "id": "t60x4.2",
+   "name": "Simax 60 × 4.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 49.87,
+   "asheville": 38.36
+  },
+  {
+   "id": "t60x5",
+   "name": "Simax 60 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 58.44,
+   "asheville": 44.95
+  },
+  {
+   "id": "t60x7",
+   "name": "Simax 60 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 89.31,
+   "asheville": 68.7
+  },
+  {
+   "id": "t60x9",
+   "name": "Simax 60 × 9",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 119.6,
+   "asheville": 91.99
+  },
+  {
+   "id": "t64",
+   "name": "Simax 64 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 31.24,
+   "asheville": 24.03
+  },
+  {
+   "id": "t65x2.2",
+   "name": "Simax 65 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 29.22,
+   "asheville": 22.47
+  },
+  {
+   "id": "t653",
+   "name": "Simax 65 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 41.82,
+   "asheville": 32.17
+  },
+  {
+   "id": "t65x4.2",
+   "name": "Simax 65 × 4.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 54.16,
+   "asheville": 41.65
+  },
+  {
+   "id": "t65x5",
+   "name": "Simax 65 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 63.48,
+   "asheville": 48.82
+  },
+  {
+   "id": "t70x2.2",
+   "name": "Simax 70 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 70.39
+  },
+  {
+   "id": "t70x3.2",
+   "name": "Simax 70 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 50.68,
+   "asheville": 38.98
+  },
+  {
+   "id": "t70x4.2",
+   "name": "Simax 70 × 4.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 65.31,
+   "asheville": 50.23
+  },
+  {
+   "id": "t70x5",
+   "name": "Simax 70 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 77.14
+  },
+  {
+   "id": "t70x7",
+   "name": "Simax 70 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 114.64,
+   "asheville": 88.18
+  },
+  {
+   "id": "t70x9",
+   "name": "Simax 70 × 9",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 147.81,
+   "asheville": 113.69
+  },
+  {
+   "id": "t75x2.2",
+   "name": "Simax 75 × 2.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 37.73,
+   "asheville": 29.02
+  },
+  {
+   "id": "t75x2.4",
+   "name": "Simax 75 × 2.4",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 41.11,
+   "asheville": 31.62
+  },
+  {
+   "id": "t75x3.2",
+   "name": "Simax 75 × 3.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 54.62,
+   "asheville": 42.01
+  },
+  {
+   "id": "t75x4.2",
+   "name": "Simax 75 × 4.2",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 70.39,
+   "asheville": 54.15
+  },
+  {
+   "id": "t75x5",
+   "name": "Simax 75 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 82.77,
+   "asheville": 63.66
+  },
+  {
+   "id": "t80x2.5",
+   "name": "Simax 80 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 45.61
+  },
+  {
+   "id": "t80x3.5",
+   "name": "Simax 80 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 63.63,
+   "asheville": 48.95
+  },
+  {
+   "id": "t80x5",
+   "name": "Simax 80 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 88.96
+  },
+  {
+   "id": "t80x7",
+   "name": "Simax 80 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 140.47
+  },
+  {
+   "id": "t80x9",
+   "name": "Simax 80 × 9",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 135.39
+  },
+  {
+   "id": "t85x2.5",
+   "name": "Simax 85 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 48.99
+  },
+  {
+   "id": "t85x3.5",
+   "name": "Simax 85 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 67.57
+  },
+  {
+   "id": "t85x5",
+   "name": "Simax 85 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 94.6
+  },
+  {
+   "id": "t90x2.5",
+   "name": "Simax 90 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 51.81
+  },
+  {
+   "id": "t90x3.5",
+   "name": "Simax 90 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 71.52
+  },
+  {
+   "id": "t90x5",
+   "name": "Simax 90 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 100.79
+  },
+  {
+   "id": "t90x7",
+   "name": "Simax 90 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 152.45
+  },
+  {
+   "id": "t95x2.5",
+   "name": "Simax 95 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 54.62
+  },
+  {
+   "id": "t95x3.5",
+   "name": "Simax 95 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 76.02
+  },
+  {
+   "id": "t95x5",
+   "name": "Simax 95 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 106.42
+  },
+  {
+   "id": "t100x2.5",
+   "name": "Simax 100 × 2.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 65.41
+  },
+  {
+   "id": "t100x3.5",
+   "name": "Simax 100 × 3.5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 90.06
+  },
+  {
+   "id": "t100x5",
+   "name": "Simax 100 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 127.44
+  },
+  {
+   "id": "t100x7",
+   "name": "Simax 100 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 202.8
+  },
+  {
+   "id": "t105x3",
+   "name": "Simax 105 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 81.57
+  },
+  {
+   "id": "t105x5",
+   "name": "Simax 105 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 134.23
+  },
+  {
+   "id": "t110x3",
+   "name": "Simax 110 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 85.81
+  },
+  {
+   "id": "t110x5",
+   "name": "Simax 110 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 141.03,
+   "asheville": 108.49
+  },
+  {
+   "id": "t110x7",
+   "name": "Simax 110 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 202.8,
+   "asheville": 156.0
+  },
+  {
+   "id": "t115x3",
+   "name": "Simax 115 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 90.06
+  },
+  {
+   "id": "t115x5",
+   "name": "Simax 115 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 146.97
+  },
+  {
+   "id": "t120x3",
+   "name": "Simax 120 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 94.3
+  },
+  {
+   "id": "t120x5",
+   "name": "Simax 120 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 153.77
+  },
+  {
+   "id": "t125x3",
+   "name": "Simax 125 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 97.52
+  },
+  {
+   "id": "t125x5",
+   "name": "Simax 125 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 160.57
+  },
+  {
+   "id": "t130x3",
+   "name": "Simax 130 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 110.15
+  },
+  {
+   "id": "t130x5",
+   "name": "Simax 130 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 180.36
+  },
+  {
+   "id": "t135x3",
+   "name": "Simax 135 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 114.26
+  },
+  {
+   "id": "t135x5",
+   "name": "Simax 135 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 188.6
+  },
+  {
+   "id": "t140x3",
+   "name": "Simax 140 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 118.39
+  },
+  {
+   "id": "t140x5",
+   "name": "Simax 140 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 195.5
+  },
+  {
+   "id": "t145x3",
+   "name": "Simax 145 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 123.9
+  },
+  {
+   "id": "t145x5",
+   "name": "Simax 145 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 202.38
+  },
+  {
+   "id": "t150x3",
+   "name": "Simax 150 × 3",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 97.44
+  },
+  {
+   "id": "t150x5",
+   "name": "Simax 150 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 160.97
+  },
+  {
+   "id": "t150x7",
+   "name": "Simax 150 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 221.78
+  },
+  {
+   "id": "t155x5",
+   "name": "Simax 155 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 168.64
+  },
+  {
+   "id": "t160x5",
+   "name": "Simax 160 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 171.57
+  },
+  {
+   "id": "t160x7",
+   "name": "Simax 160 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 250.59
+  },
+  {
+   "id": "t165x5",
+   "name": "Simax 165 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 177.9
+  },
+  {
+   "id": "t170x5",
+   "name": "Simax 170 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 188.89
+  },
+  {
+   "id": "t170x7",
+   "name": "Simax 170 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 276.06
+  },
+  {
+   "id": "t178x4.1",
+   "name": "Simax 178 × 4.1",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 165.7
+  },
+  {
+   "id": "t180x5",
+   "name": "Simax 180 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 199.75
+  },
+  {
+   "id": "t180x7",
+   "name": "Simax 180 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 277.91
+  },
+  {
+   "id": "t190x5",
+   "name": "Simax 190 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 349.86
+  },
+  {
+   "id": "t190x7",
+   "name": "Simax 190 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 487.85
+  },
+  {
+   "id": "t200x5",
+   "name": "Simax 200 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 372.21
+  },
+  {
+   "id": "t200x7",
+   "name": "Simax 200 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 513.15
+  },
+  {
+   "id": "t215x7",
+   "name": "Simax 215 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 695.63
+  },
+  {
+   "id": "t225x7",
+   "name": "Simax 225 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 727.25
+  },
+  {
+   "id": "t240x7",
+   "name": "Simax 240 × 7",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 776.95
+  },
+  {
+   "id": "t250x5",
+   "name": "Simax 250 × 5",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "abr": 582.7
+  },
+  {
+   "id": "tca4x0.8",
+   "name": "Simax 4 × 0.8 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 0.66
+  },
+  {
+   "id": "tca5x0.5",
+   "name": "Simax 5 × 0.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.08
+  },
+  {
+   "id": "tca5x1",
+   "name": "Simax 5 × 1 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.04
+  },
+  {
+   "id": "tca5x1.5",
+   "name": "Simax 5 × 1.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.0
+  },
+  {
+   "id": "tca6x1",
+   "name": "Simax 6 × 1 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.52
+  },
+  {
+   "id": "tca6x2",
+   "name": "Simax 6 × 2 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.4
+  },
+  {
+   "id": "tca6x2.5",
+   "name": "Simax 6 × 2.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.3
+  },
+  {
+   "id": "tca7x1.5",
+   "name": "Simax 7 × 1.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 2.04
+  },
+  {
+   "id": "tca7x2",
+   "name": "Simax 7 × 2 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.96
+  },
+  {
+   "id": "tca7x2.5",
+   "name": "Simax 7 × 2.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 1.86
+  },
+  {
+   "id": "tca8x1",
+   "name": "Simax 8 × 1 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 2.75
+  },
+  {
+   "id": "tca8x1.5",
+   "name": "Simax 8 × 1.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 2.69
+  },
+  {
+   "id": "tca8x2",
+   "name": "Simax 8 × 2 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 2.62
+  },
+  {
+   "id": "tca8x2.5",
+   "name": "Simax 8 × 2.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 2.52
+  },
+  {
+   "id": "tca8x3",
+   "name": "Simax 8 × 3 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 2.39
+  },
+  {
+   "id": "tca8x3.5",
+   "name": "Simax 8 × 3.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 2.26
+  },
+  {
+   "id": "tca9x1.5",
+   "name": "Simax 9 × 1.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 3.44
+  },
+  {
+   "id": "tca9x2",
+   "name": "Simax 9 × 2 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 3.36
+  },
+  {
+   "id": "tca9x2.5",
+   "name": "Simax 9 × 2.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 3.26
+  },
+  {
+   "id": "tca9x3",
+   "name": "Simax 9 × 3 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 3.13
+  },
+  {
+   "id": "tca9x3.5",
+   "name": "Simax 9 × 3.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 3.01
+  },
+  {
+   "id": "tca10x1.5",
+   "name": "Simax 10 × 1.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 4.25
+  },
+  {
+   "id": "tca10x2",
+   "name": "Simax 10 × 2 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 4.43
+  },
+  {
+   "id": "tca10x2.5",
+   "name": "Simax 10 × 2.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 4.07
+  },
+  {
+   "id": "tca10x3",
+   "name": "Simax 10 × 3 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 3.97
+  },
+  {
+   "id": "tca10x3.5",
+   "name": "Simax 10 × 3.5 capillary",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "capillary",
+   "abr": 3.84
+  },
+  {
+   "id": "tda9x4",
+   "name": "Simax 9 × 4 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 2.65
+  },
+  {
+   "id": "tda10x4.5",
+   "name": "Simax 10 × 4.5 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 3.09
+  },
+  {
+   "id": "tda12x5.3",
+   "name": "Simax 12 × 5.3 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 4.66,
+   "asheville": 3.58
+  },
+  {
+   "id": "tda15x6.5",
+   "name": "Simax 15 × 6.5 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 7.22
+  },
+  {
+   "id": "tda16x7.1",
+   "name": "Simax 16 × 7.1 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 8.34
+  },
+  {
+   "id": "tda17x7",
+   "name": "Simax 17 × 7 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 9.76
+  },
+  {
+   "id": "tda18x7.8",
+   "name": "Simax 18 × 7.8 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 10.12
+  },
+  {
+   "id": "tda19x8.5",
+   "name": "Simax 19 × 8.5 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 11.53
+  },
+  {
+   "id": "tda20x8.2",
+   "name": "Simax 20 × 8.2 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 13.29,
+   "asheville": 10.23
+  },
+  {
+   "id": "tda22x11.5",
+   "name": "Simax 22 × 11.5 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 13.47
+  },
+  {
+   "id": "tda24x12",
+   "name": "Simax 24 × 12 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 16.77
+  },
+  {
+   "id": "tda28x17.5",
+   "name": "Simax 28 × 17.5 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 19.45
+  },
+  {
+   "id": "tda30x18",
+   "name": "Simax 30 × 18 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 22.1,
+   "asheville": 17.01
+  },
+  {
+   "id": "tda32x19",
+   "name": "Simax 32 × 19 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 24.62
+  },
+  {
+   "id": "tda40x24",
+   "name": "Simax 40 × 24 daisy",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "daisy",
+   "abr": 37.27
+  },
+  {
+   "id": "tsc11x1",
+   "name": "Simax 11 × 1 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 4.01,
+   "asheville": 3.09
+  },
+  {
+   "id": "tsc14x1",
+   "name": "Simax 14 × 1 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "asheville": 2.29
+  },
+  {
+   "id": "tsc15x1",
+   "name": "Simax 15 × 1 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 5.62
+  },
+  {
+   "id": "tsc22x1",
+   "name": "Simax 22 × 1 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 5.7
+  },
+  {
+   "id": "tsc26x1.5",
+   "name": "Simax 26 × 1.5 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 9.39,
+   "asheville": 7.21
+  },
+  {
+   "id": "tsc30x2",
+   "name": "Simax 30 × 2 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 14.13,
+   "asheville": 10.87
+  },
+  {
+   "id": "tsc38x2",
+   "name": "Simax 38 × 2 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 31.02
+  },
+  {
+   "id": "tsc40x2",
+   "name": "Simax 40 × 2 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 21.68,
+   "asheville": 16.68
+  },
+  {
+   "id": "tsc50x2.5",
+   "name": "Simax 50 × 2.5 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 33.29,
+   "asheville": 25.61
+  },
+  {
+   "id": "tsc60x2.3",
+   "name": "Simax 60 × 2.3 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 44.54
+  },
+  {
+   "id": "tsc70x2.8",
+   "name": "Simax 70 × 2.8 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 62.73,
+   "asheville": 48.25
+  },
+  {
+   "id": "tsc80x3.2",
+   "name": "Simax 80 × 3.2 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 93.1,
+   "asheville": 71.62
+  },
+  {
+   "id": "tsc100x3",
+   "name": "Simax 100 × 3 scallop",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "scallop",
+   "abr": 118.48
+  },
+  {
+   "id": "tir15x7",
+   "name": "Simax 15 × 7 iris",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "iris",
+   "abr": 6.55,
+   "asheville": 5.04
+  },
+  {
+   "id": "tir19x9.5",
+   "name": "Simax 19 × 9.5 iris",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "iris",
+   "abr": 11.88,
+   "asheville": 9.14
+  },
+  {
+   "id": "tir24x10.5",
+   "name": "Simax 24 × 10.5 iris",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "iris",
+   "abr": 18.55,
+   "asheville": 14.27
+  },
+  {
+   "id": "tov14x6.3",
+   "name": "Simax 14 × 6.3 oval",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "oval",
+   "abr": 4.81
+  },
+  {
+   "id": "tov14.5x3.5",
+   "name": "Simax 14.5 × 3.5 oval",
+   "brand": "simax",
+   "type": "tube",
+   "unit": "length",
+   "shape": "oval",
+   "abr": 3.84
   },
   {
    "id": "nsAbsinthe",
@@ -3810,6 +6867,798 @@
    "type": "color",
    "unit": "lb",
    "maker": 39.0
+  },
+  {
+   "id": "maAgate",
+   "name": "Agate",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maCalypsoBETAB",
+   "name": "Calypso BETA B",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maChromium",
+   "name": "Chromium",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 150.0
+  },
+  {
+   "id": "maCitrine",
+   "name": "Citrine",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maElectrum",
+   "name": "Electrum",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 150.0
+  },
+  {
+   "id": "maGoldAmethyst",
+   "name": "Gold Amethyst",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 180.0
+  },
+  {
+   "id": "maGoldAmethystLite",
+   "name": "Gold Amethyst Lite",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maGoldAmethystSAPPHIRIN",
+   "name": "Gold Amethyst SAPPHIRIN",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "maGoldRuby",
+   "name": "Gold Ruby",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 180.0
+  },
+  {
+   "id": "maIon",
+   "name": "Ion",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 160.0
+  },
+  {
+   "id": "maLimestone",
+   "name": "Limestone",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maLotusWhite",
+   "name": "Lotus White",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 160.0
+  },
+  {
+   "id": "maMetaTerrania",
+   "name": "Meta-Terrania",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maMoonstone",
+   "name": "Moonstone",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maNeptune",
+   "name": "Neptune",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maNeptunium",
+   "name": "Neptunium",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 150.0
+  },
+  {
+   "id": "maNeutronium",
+   "name": "Neutronium",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 120.0
+  },
+  {
+   "id": "maPlantphibian",
+   "name": "Plantphibian",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maQuasarBETA",
+   "name": "Quasar BETA",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "maQuasarLiteBETA",
+   "name": "Quasar Lite BETA",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 120.0
+  },
+  {
+   "id": "maRoyalJelly",
+   "name": "Royal Jelly",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 180.0
+  },
+  {
+   "id": "maSunstone",
+   "name": "Sunstone",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 120.0
+  },
+  {
+   "id": "maTelemagenta",
+   "name": "Telemagenta",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 180.0
+  },
+  {
+   "id": "maXenomorph",
+   "name": "Xenomorph",
+   "brand": "ma",
+   "type": "color",
+   "unit": "lb",
+   "maker": 140.0
+  },
+  {
+   "id": "ebAcadianNight",
+   "name": "Acadian Night",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebBrightYellow",
+   "name": "Bright Yellow",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebChocolateOpal",
+   "name": "Chocolate Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebChocolateOpalDense",
+   "name": "Chocolate Opal Dense",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebDarkPhoenix",
+   "name": "Dark Phoenix",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebDenseGlopal",
+   "name": "Dense Glopal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebDensePineappleJuice",
+   "name": "Dense Pineapple Juice",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebDietBlueCheese",
+   "name": "Diet Blue Cheese",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebDietBlueCheeseVariant",
+   "name": "Diet Blue Cheese Variant",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "ebExpBlack",
+   "name": "Exp. Black",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebExpBlackPearl",
+   "name": "Exp. Black Pearl",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 110.0
+  },
+  {
+   "id": "ebExpBlue",
+   "name": "Exp. Blue",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebExpBluePearl",
+   "name": "Exp. Blue Pearl",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebExpCinnabar",
+   "name": "Exp. Cinnabar",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpCoral",
+   "name": "Exp. Coral",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebExpCoralineSatin",
+   "name": "Exp. Coraline Satin",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebExpCosmos",
+   "name": "Exp. Cosmos",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebExpDarkBlueRaspberry",
+   "name": "Exp. Dark Blue Raspberry",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebExpDarkGreenPearl",
+   "name": "Exp. Dark Green Pearl",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpDenseCoralvariant",
+   "name": "Exp. Dense Coral variant",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "ebExpDenseYellowOpal",
+   "name": "Exp. Dense Yellow Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpDenseYellowOpalunique",
+   "name": "Exp. Dense Yellow Opal unique",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "ebExpDesertRose",
+   "name": "Exp. Desert Rose",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpGoldPurple",
+   "name": "Exp. Gold Purple",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 120.0
+  },
+  {
+   "id": "ebExpGreenOlive",
+   "name": "Exp. Green Olive",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "ebExpGreenOpal",
+   "name": "Exp. Green Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebExpLightBlueCrimson",
+   "name": "Exp. Light Blue Crimson",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebExpLightOrangeOpal",
+   "name": "Exp. Light Orange Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebExpLightTransparentPearl",
+   "name": "Exp. Light Transparent Pearl",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebExpMarigold",
+   "name": "Exp. Marigold",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpPearl",
+   "name": "Exp. Pearl",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 110.0
+  },
+  {
+   "id": "ebExpPearlSparkle",
+   "name": "Exp. Pearl Sparkle",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpPearlVariant",
+   "name": "Exp. Pearl Variant",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpSagePearl",
+   "name": "Exp. Sage Pearl",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebExpSagePearlLightSparkle",
+   "name": "Exp. Sage Pearl Light Sparkle",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 110.0
+  },
+  {
+   "id": "ebExpSwampPearl",
+   "name": "Exp. Swamp Pearl",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 110.0
+  },
+  {
+   "id": "ebExpTransitionalGoldPurple",
+   "name": "Exp. Transitional Gold Purple",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 120.0
+  },
+  {
+   "id": "ebExpTransparentCoral",
+   "name": "Exp. Transparent Coral",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebExpTransparentGreen",
+   "name": "Exp. Transparent Green",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "ebExpTransparentOrange",
+   "name": "Exp. Transparent Orange",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebExpYellowOpal",
+   "name": "Exp. Yellow Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebIceWaterUV",
+   "name": "Ice Water UV",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebIcyBlueSatin",
+   "name": "Icy Blue Satin",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 110.0
+  },
+  {
+   "id": "ebJungleJuicevariant",
+   "name": "Jungle Juice variant",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebLightBright",
+   "name": "Light Bright",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebLightRusset",
+   "name": "Light Russet",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebMango",
+   "name": "Mango",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebMarina",
+   "name": "Marina",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebMarinaDense",
+   "name": "Marina Dense",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebMoistRaspberry",
+   "name": "Moist Raspberry",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebMoistRaspberryUnique",
+   "name": "Moist Raspberry Unique",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebNeoOpal",
+   "name": "Neo Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebOliveOil",
+   "name": "Olive Oil",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebOpaline",
+   "name": "Opaline",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebPhoenix",
+   "name": "Phoenix",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebPineapple",
+   "name": "Pineapple",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebPurpleRainbowunique",
+   "name": "Purple Rainbow unique",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebRainbowOpal",
+   "name": "Rainbow Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebRoseQuartzTransparent",
+   "name": "Rose Quartz Transparent",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebRusset",
+   "name": "Russet",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebRussetOpal",
+   "name": "Russet Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebSamurai",
+   "name": "Samurai",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
+  },
+  {
+   "id": "ebSilverOpal",
+   "name": "Silver Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebSonic",
+   "name": "Sonic",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebTanzanite",
+   "name": "Tanzanite",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebTransitionalCinnabar",
+   "name": "Transitional Cinnabar",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebTransitionalMango",
+   "name": "Transitional Mango",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebTransitionalPhoenix",
+   "name": "Transitional Phoenix",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebTransitionalRoseQuartz",
+   "name": "Transitional Rose Quartz",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebTransparentMarina",
+   "name": "Transparent Marina",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebTransparentPhoenix",
+   "name": "Transparent Phoenix",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 90.0
+  },
+  {
+   "id": "ebTransparentShiftyPeachOpal",
+   "name": "Transparent Shifty Peach Opal",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 70.0
+  },
+  {
+   "id": "ebTransparentShiftySauce",
+   "name": "Transparent Shifty Sauce",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 100.0
+  },
+  {
+   "id": "ebWildberrySatin",
+   "name": "Wildberry Satin",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 80.0
+  },
+  {
+   "id": "ebYellowOpalSatinUnique",
+   "name": "Yellow Opal Satin Unique",
+   "brand": "eb",
+   "type": "color",
+   "unit": "lb",
+   "maker": 60.0
   }
  ]
 }
