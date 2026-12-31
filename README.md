@@ -1,40 +1,37 @@
-# Glass Pricer updates
+# Glass Studio OS updates
 
-The public home for everything a Glass Pricer device downloads.
+The public home for everything the Glass Studio OS panel downloads. New versions are under **Releases**.
 
 | File | What it does |
 |---|---|
-| `prices.json` | Glass prices. GitHub checks the stores on the 1st of each month and saves changes here |
-| `report.md` | What the last price check found, once it has run |
-| `firmware/latest.json` | The newest software version. Devices read it at startup and ask before updating. Version 0.0.0 means nothing is out yet |
+| `glass.json` | Glass prices, from version 0.16.0 on. GitHub reads the stores on the 1st of each month and saves changes here |
+| `stock.json` | What each store is sold out of. GitHub checks twice a day |
+| `report.md` | What the last price check found |
+| `prices.json` | The older price list, for panels before 0.16.0. It no longer changes |
 
 ## Stores
 
 | Store | What it's used for |
 |---|---|
-| ABR Imagery | Northstar, Lunar and Momka color, every Simax tube and rod |
-| Asheville Glass Supply | Northstar and Lunar color, Simax tubes and rods |
-| Glass Alchemy | Their own color |
+| ABR Imagery | Northstar, Trautman and Chinese color, frit, color tubing, Simax and Schott |
+| Asheville Glass Supply | Northstar color and frit, Simax, Chinese color |
+| Lampwork Supply | Northstar, Glass Alchemy, Trautman and Chinese color, frit, Simax and Schott. Regular prices, not sale prices |
+| Glass Alchemy | Their own color and frit |
 | Molten Aura Labs | Their own color: first quality, by the full pound |
-| Eastboro Glass | Their own color rod: the best grade they list, 1st, then B+, then B. Never odds or seconds |
+| Eastboro Glass | Their own color rod and frit |
 
 ## Set it up
 1. Open **Settings > Actions > General**. Under **Workflow permissions**, choose **Read and write permissions** and save.
-2. Open the **Actions** tab, pick **Check glass prices** and press **Run workflow**.
-3. When it finishes, open `report.md` to see what it found.
+2. Open the **Actions** tab, pick **Check store stock** and press **Run workflow**. It takes about 6 minutes.
 
-After that it runs by itself on the 1st of each month. To check sooner, press **Run workflow** any time. To change the schedule, edit the `cron` line in `.github/workflows/prices.yml`. GitHub may pause the schedule if the repository sits unused for a couple of months. If so, press the button on the Actions tab to turn it back on.
+After that both checks run by themselves. To check sooner, press **Run workflow** any time. **Check glass prices** takes about 12 minutes.
 
-If you're uploading by hand, include the `.github` folder, because it holds the schedule. If your computer hides it, turn on hidden files (Mac: Command + Shift + period).
-
-To add colors and Simax sizes the stores have started selling, tick **Also add colors that aren't on the list yet** when you press **Run workflow**.
+If you're uploading by hand, include the `.github` folder, because it holds the schedules.
 
 ## How it protects your prices
-- If a store can't be reached, or a price is missing or $0.00, the last good price stays.
+- If a store can't be reached, or a price is missing or $0.00, the last good price stays. The same goes for what is sold out.
 - If a price moves more than 40%, it isn't used. It's listed in `report.md` so you can check it.
-- Clear glass sold only by the case is divided by the number in a case. If that number can't be right for its weight, the price is left out.
-- If Asheville's price for a Simax size is far from ABR's, it's left out and listed in `report.md`.
-- To set a price by hand, edit it in `prices.json`. Color is per pound. Clear glass is per 59-inch length.
+- To set a price by hand, edit it in `glass.json`. Color is per pound, and `4` after a store's name is a 4 oz jar of frit. Clear glass is per 59-inch length, Chinese tubing per 48-inch length.
 
 ## Good to know
 - Nothing here needs a password or key, so don't add any. The repository is public.
