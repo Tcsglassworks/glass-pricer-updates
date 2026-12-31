@@ -1,0 +1,28 @@
+name: Check store stock
+
+on:
+  schedule:
+    - cron: "23 11,17 * * *"  # early morning and early afternoon on the US East Coast, every day (the time here is UTC)
+  workflow_dispatch:          # adds a "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+concurrency: glass
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 test_pull_stock.py
+      - name: See what's sold out
+        run: python3 pull_stock.py
+      - name: Save it
+        run: |
+          git config user.name "price-checker"
+          git config user.email "price-checker@users.noreply.github.com"
+          git add stock.json
+          git diff --cached --quiet || git commit -m "Store stock $(date -u +'%F %H:%M')"
+          git push
