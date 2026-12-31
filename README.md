@@ -4,7 +4,7 @@ The public home for everything the Glass Studio OS panel downloads. New versions
 
 | File | What it does |
 |---|---|
-| `glass.json` | Glass prices, from version 0.16.0 on. GitHub reads the stores on the 1st of each month and saves changes here |
+| `glass.json` | Glass prices, from version 0.16.0 on. Firsts, odds and seconds, from version 0.17.0 on. GitHub reads the stores on the 1st of each month and saves changes here |
 | `stock.json` | What each store is sold out of. GitHub checks twice a day |
 | `report.md` | What the last price check found |
 | `prices.json` | The older price list, for panels before 0.16.0. It no longer changes |
@@ -31,7 +31,7 @@ If you're uploading by hand, include the `.github` folder, because it holds the 
 ## How it protects your prices
 - If a store can't be reached, or a price is missing or $0.00, the last good price stays. The same goes for what is sold out.
 - If a price moves more than 40%, it isn't used. It's listed in `report.md` so you can check it.
-- To set a price by hand, edit it in `glass.json`. Color is per pound, and `4` after a store's name is a 4 oz jar of frit. Clear glass is per 59-inch length, Chinese tubing per 48-inch length.
+- To set a price by hand, edit it in `glass.json`. Color is per pound, and `4` after a store's name is a 4 oz jar of frit. `_o` after a store's name is odds, and `_s` is seconds. Clear glass is per 59-inch length, Chinese tubing per 48-inch length.
 
 ## Good to know
 - Nothing here needs a password or key, so don't add any. The repository is public.

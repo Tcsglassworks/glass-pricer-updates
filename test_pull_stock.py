@@ -28,4 +28,23 @@ assert ask(rod=False, lws=False, peach=False) == {"nsAmber": "al", "gaPeach": "m
 off = raw()
 off["lws"] = {k: [] for k in off["lws"]}
 assert p.check([dict(i) for i in ITEMS], off, {"nsAmber": "al"})[0] == {"nsAmber": "l"}      # Lampwork couldn't be read, so its last answer stays, and ABR's is new
+# Odds and seconds: read apart from first quality, for the price and for what is sold out
+import pull_grades as g
+
+
+def rods(odd=True, second=True):
+    r = raw()
+    r["abr"] += [shop("Northstar Rod - Amber - Odds", ("LB", "60", odd)), shop("Northstar Rod - Amber - Seconds", ("LB", "40", second)), shop("Northstar Rod - Zebra - Seconds", ("LB", "35", True))]
+    r["lws"]["northstar"] += [dict(r["lws"]["northstar"][0], name="Lucid Odd Quality Rod", retail_price=55, spec_slugs=["rod", "odd-quality"], family_name="Lucid"), dict(r["lws"]["northstar"][0], name="Lucid Slugger Bar Second Quality Rod", retail_price=30, spec_slugs=["rod", "second-quality"], family_name="Lucid")]
+    return r
+
+
+items = [dict(i) for i in ITEMS]
+assert g.add(items, rods(), []) == 1, [i["name"] for i in items]
+amber = items[0]
+assert (amber["abr"], amber["abr_o"], amber["abr_s"], amber.get("lws_o")) == (80, 60, 40, None), amber
+assert items[-1]["name"] == "Lucid" and items[-1]["lws_o"] == 55 and "lws" not in items[-1]
+assert p.check(items, rods())[0] == {}
+assert p.check(items, rods(odd=False))[0] == {"nsAmber": "1"}
+assert p.check(items, rods(odd=False, second=False))[0] == {"nsAmber": "15"}
 print("Stock checker: all good")

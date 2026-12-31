@@ -1,6 +1,7 @@
 """Which stores are sold out of what. Reads the stores the same way as pull_glass.py, once with everything and once with only what they can sell today.
 What is in the first and not in the second is sold out. Writes stock.json, which is small, so the panel can fetch it often.
-A letter for each store that is out: a ABR, s Asheville, l Lampwork, m the maker. A capital is the 4 oz jar of a frit, a small one everything else."""
+A letter for each store that is out: a ABR, s Asheville, l Lampwork, m the maker. A capital is the 4 oz jar of a frit, a small one everything else.
+1 to 4 are the odds at those four stores, and 5 to 8 the seconds."""
 import copy
 import json
 import sys
@@ -8,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import pull_glass as glass
+import pull_grades as grades
 import pull_prices as old
 
 HERE = Path(__file__).parent
@@ -47,14 +49,15 @@ def check(items, raw, last=None):
     glass.WALLS.clear()
     every = sold(items, raw)
     today = sold(items, in_stock(raw))
+    lower = {g: (grades.read(items, grades.only(in_stock(raw), g))[0], first) for g, first in (("o", 1), ("s", 5))}
     read = {"abr": raw["abr"] and raw["abr_clear"], "asheville": raw["asheville"], "lws": any(raw["lws"].values()) and raw["lws_clear"]}
     maker = {"ga": raw["ga"], "eb": raw["eb"], "ma": raw["ma"]}
     out, gone = {}, []
     for i in items:
         s = ""
-        for store, letter in LETTER.items():
+        for n, (store, letter) in enumerate(LETTER.items()):
             if not (maker.get(i["brand"]) if store == "maker" else read[store]):
-                s += "".join(c for c in last.get(i["id"], "") if c.lower() == letter)
+                s += "".join(c for c in last.get(i["id"], "") if c.lower() == letter or c in (str(1 + n), str(5 + n)))
                 continue
             for jar in (False, True):
                 if not i.get(store + ("4" if jar else "")):
@@ -64,6 +67,9 @@ def check(items, raw, last=None):
                     s += letter.upper() if jar else letter
                     if k not in every:
                         gone.append(f"{i['name']} ({i['id']}), {store}")
+            for g, (has, first) in lower.items():
+                if i.get(f"{store}_{g}") and (i["id"], store) not in has:
+                    s += str(first + n)
         if s:
             out[i["id"]] = s
     return out, gone

@@ -503,9 +503,12 @@ def main():
         mine = [i for i in items if not i.get("form")]
         old.apply({"items": mine}, store, old.read_own(store, rows, mine))
     new = merge(items, gather(raw), report)
+    report += ["", "**Odds and seconds:**"]
+    import pull_grades      # here, because it uses this file too
+    new += pull_grades.add(items, raw, report)
     report += ["", f"{new} new items", "", "**Prices that don't fit:**"]
     checks(items, report)
-    data["items"] = in_order([i for i in items if any(i.get(s) or i.get(s + "4") for s in STORES)])
+    data["items"] = in_order([i for i in items if any(i.get(s + f) for s in STORES for f in ("", "4", "_o", "_s"))])
     if any(raw[k] for k in ("abr", "asheville")):
         data["checked"] = today
     if json.dumps(data["items"], sort_keys=True) != before:

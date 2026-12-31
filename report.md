@@ -1,9 +1,11 @@
 # Glass price check, 2026-12-30
 
-abr: 9559 products read, 0 prices changed
-asheville: 709 products read, 0 prices changed
-maker: 155 products read, 0 prices changed
+abr: 3811 products read, 0 prices changed
+asheville: 466 products read, 0 prices changed
+maker: 181 products read, 0 prices changed
 - big jump, not used: Singular Passion: $63.29 to $35.00
+
+**Odds and seconds:**
 
 0 new items
 
