@@ -276,7 +276,7 @@ def read_ga(out, rows):
         if re.search(r"bundle|mystery|clear frit|sample", p.get("title", ""), re.I):
             continue
         for v in p.get("variants", []):
-            m = re.match(r"Frit / .*?(1 ?lb|4 ?oz jar) / (\d+) Grade", str(v.get("title")), re.I)
+            m = re.match(r"Frit / .*?(1 ?lb|4 ?oz)(?: jar)? / (\d+) Grade", str(v.get("title")), re.I)
             if m and m[2] in GRIT:
                 frit(out, "ga", name, GRIT[m[2]], "maker", old.money(v), "lb" in m[1].lower())
 
@@ -480,14 +480,18 @@ def lws_clear(quick=False, listed=None, opened=lws_family):
 
 
 def enough(name, out):
-    """Lampwork changed their whole site once. When less than half of what we know from them can be found, their list means something else now, and the old one stays."""
-    if name == "lws":
-        items = json.loads((HERE / "glass.json").read_text())["items"]
-        by = {v["id"]: k for k, v in index(items)[0].items()}
-        had = [i["id"] for i in items if i.get("lws") and i["type"] == "color"]
-        found = sum(by.get(i) in out for i in had)
+    """Stores change their sites. When less than half of what we know from one can be found, its list means something else now, and the old one stays. Pounds and jars each count by themselves."""
+    mine = {"lws": ("lws", lambda i: i["type"] == "color"), "ga": ("maker", lambda i: i["brand"] == "ga" and i.get("form") == "frit")}.get(name)
+    if not mine:
+        return
+    store, its = mine
+    items = [i for i in json.loads((HERE / "glass.json").read_text())["items"] if its(i)]
+    by = {v["id"]: k for k, v in index(items)[0].items()}
+    for field, kind in (("", "prices"), ("4", "jars")):
+        had = [i["id"] for i in items if i.get(store + field)]
+        found = sum(store in out.get(by.get(i), {kind: {}})[kind] for i in had)
         if found * 2 < len(had):
-            raise ValueError(f"only {found} of {len(had)} colors found, so their site has changed")
+            raise ValueError(f"only {found} of {len(had)} {'jars' if field else 'colors'} found, so their site has changed")
 
 
 def from_stores(report, quick=False):

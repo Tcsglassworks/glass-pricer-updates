@@ -58,6 +58,9 @@ pre = {"name": "Star White Fore Powder Frit 4 oz.", "uom": "4OZJAR", "retail_pri
 got = {}
 pg.read_lws(got, {"northstar": [pg.lws_whole(pre), pg.lws_whole(dict(pre, name="Star White Rod", uom="LB", variant_canonical_path="rod-second-quality"))], "trautman": [], "glass-alchemy": [], "chinese-color": [pg.lws_whole(new)]})
 assert sorted((k[0], e["name"], e.get("size")) for k, e in got.items()) == [("cntube", "Milky blue", None), ("frit", "Star White", 5)], got
+got = {}
+pg.read_ga(got, [{"title": "Raven, 9749", "variants": [{"title": "Frit / 4oz / 38 Grade", "price": "12.00"}, {"title": "Frit / 4oz Jar / 70 Grade", "price": "12.50"}, {"title": "Frit / 1lb / 70 Grade", "price": "48.00"}]}])
+assert [(e["size"], e["prices"], e["jars"]) for e in got.values()] == [(2, {}, {"maker": 12.0}), (3, {"maker": 48.0}, {"maker": 12.5})], got
 real = (pg.enough, pg.lws_category, pg.lws_clear, pg.old.fetch, pg.old.fetch_molten)
 pg.lws_category = lambda c: [bare] if c == "northstar" else []
 pg.lws_clear = lambda quick=False: {}
