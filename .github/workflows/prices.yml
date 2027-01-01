@@ -2,7 +2,7 @@ name: Check glass prices
 
 on:
   schedule:
-    - cron: "23 10 1 * *"    # the 1st of each month, early morning on the US East Coast (the time here is UTC)
+    - cron: "23 10 1-5 * *"  # the 1st of each month, early morning on the US East Coast (the time here is UTC). The next four days only try again if it didn't work
   workflow_dispatch:          # adds a "Run workflow" button on GitHub
 
 permissions:
@@ -16,8 +16,13 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Is it done for this month?
+        id: month
+        if: github.event_name == 'schedule'
+        run: grep -q "\"checked\":\"$(date -u +%Y-%m)-" glass.json && echo "done=yes" >> "$GITHUB_OUTPUT" || echo "not yet"
       - run: python3 test_pull_stock.py
       - name: Read the stores
+        if: steps.month.outputs.done != 'yes'
         run: python3 pull_glass.py
       - name: Save changes
         run: |

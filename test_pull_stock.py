@@ -47,4 +47,29 @@ assert items[-1]["name"] == "Lucid" and items[-1]["lws_o"] == 55 and "lws" not i
 assert p.check(items, rods())[0] == {}
 assert p.check(items, rods(odd=False))[0] == {"nsAmber": "1"}
 assert p.check(items, rods(odd=False, second=False))[0] == {"nsAmber": "15"}
+# One product without its labels, and a store whose list makes no sense
+import pull_glass as pg
+
+bare = dict(raw()["lws"]["northstar"][0])
+del bare["spec_slugs"], bare["variant_path"]
+assert pg.lws_whole(bare)["spec_slugs"] == ["first-quality", "rod"] and pg.lws_whole({"name": "Jar", "spec_slugs": ["frit"]})["spec_slugs"] == ["frit"]
+new = {"name": "Milky Blue 32 x 4mm Tubing - Full 4 ft Tube", "uom": "TB", "retail_price": 30, "display_price": 30, "family_slug": "chinese-color-milky-blue", "variant_canonical_path": "tube-32x4mm-full-4-ft"}      # their list since December 31, 2026
+pre = {"name": "Star White Fore Powder Frit 4 oz.", "uom": "4OZJAR", "retail_price": 15, "display_price": 15, "family_slug": "northstar-star-white-54", "variant_canonical_path": "frit-fore-powder-4-oz-jar"}
+got = {}
+pg.read_lws(got, {"northstar": [pg.lws_whole(pre), pg.lws_whole(dict(pre, name="Star White Rod", uom="LB", variant_canonical_path="rod-second-quality"))], "trautman": [], "glass-alchemy": [], "chinese-color": [pg.lws_whole(new)]})
+assert sorted((k[0], e["name"], e.get("size")) for k, e in got.items()) == [("cntube", "Milky blue", None), ("frit", "Star White", 5)], got
+real = (pg.enough, pg.lws_category, pg.lws_clear, pg.old.fetch, pg.old.fetch_molten)
+pg.lws_category = lambda c: [bare] if c == "northstar" else []
+pg.lws_clear = lambda quick=False: {}
+pg.old.fetch = lambda url, c: [{"title": None, "variants": 5}] if url == pg.ASH else raw()["abr"] if url == pg.ABR and not c else []
+pg.old.fetch_molten = lambda url: []
+said = []
+assert pg.from_stores(said, quick=True)["lws"] == {c: [] for c in ("northstar", "trautman", "glass-alchemy", "chinese-color")} and any("site has changed" in s for s in said), said
+pg.enough = lambda name, out: None
+said = []
+got = pg.from_stores(said, quick=True)
+assert got["asheville"] == [] and len(got["abr"]) == 3 and len(said) == 1 and "asheville" in said[0], (said, got["asheville"])
+found = pg.gather(got)
+assert [e["prices"] for k, e in found.items() if k[0] == "rod"] == [{"lws": 82}], found
+pg.enough, pg.lws_category, pg.lws_clear, pg.old.fetch, pg.old.fetch_molten = real
 print("Stock checker: all good")

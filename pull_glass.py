@@ -3,6 +3,7 @@ with prices from ABR Imagery, Asheville Glass Supply, Lampwork Supply and the ma
 The same rules protect it as before: a missing price keeps the last good one, and a jump over 40% is only reported.
 Usage: pull_glass.py [--saved FOLDER]     --saved reads store lists kept in a folder instead of the stores
 """
+import copy
 import json, math, re, sys, time
 from datetime import date
 from pathlib import Path
@@ -211,6 +212,16 @@ def read_asheville(out, rows):
                     mm = float(m[1])
                     lb = old.money(v) * 16 if mm == 7 else rod_lb(old.money(v), mm, 24 if "2 feet" in sold.lower() else CN_LONG)
                     cn_rod(out, name.strip(), mm, "asheville", lb)
+
+
+def lws_whole(x):
+    """One of their products the way read_lws wants it. Since December 31, 2026 their list has the same facts under other names, and no labels: then the name and the address say it."""
+    x, n = dict(x), x.get("name") or ""
+    path = x.get("variant_path") or x.get("variant_canonical_path") or ""
+    x.update(name=n, uom=x.get("uom") or "", variant_path=path, retail_price=x.get("retail_price"), display_price=x.get("display_price"), family_name=x.get("family_name") or (x.get("family_slug") or "").replace("-", " ").title() or n)
+    if x.get("spec_slugs") is None:
+        x["spec_slugs"] = [s for s, w in (("first-quality", r"first quality"), ("odd-quality", r"odd quality"), ("second-quality", r"second quality"), ("frit", r"\bfrit\b"), ("tube", r"\b(tube|tubing|wonder ?tube)\b"), ("rod", r"\brods?\b")) if re.search(w, n + " " + path.replace("-", " "), re.I)]
+    return x
 
 
 # ---- Lampwork Supply. Their regular price, since a sale can be over long before the next check
@@ -468,18 +479,35 @@ def lws_clear(quick=False, listed=None, opened=lws_family):
     return out
 
 
+def enough(name, out):
+    """Lampwork changed their whole site once. When less than half of what we know from them can be found, their list means something else now, and the old one stays."""
+    if name == "lws":
+        items = json.loads((HERE / "glass.json").read_text())["items"]
+        by = {v["id"]: k for k, v in index(items)[0].items()}
+        had = [i["id"] for i in items if i.get("lws") and i["type"] == "color"]
+        found = sum(by.get(i) in out for i in had)
+        if found * 2 < len(had):
+            raise ValueError(f"only {found} of {len(had)} colors found, so their site has changed")
+
+
 def from_stores(report, quick=False):
-    """A store that can't be read gives an empty list, and its old prices stay."""
+    """A store that can't be read gives an empty list, and its old prices stay. So does one whose list can't be understood, so that a change at one store never stops the others."""
+    tries = {"abr": read_abr, "abr_clear": read_schott, "asheville": read_asheville, "ga": read_ga, "eb": read_eb, "lws": read_lws, "lws_clear": read_lws_clear}
     empty = {c: [] for c in ("northstar", "trautman", "glass-alchemy", "chinese-color")}
     jobs = {"abr": (lambda: old.fetch(ABR, ""), []), "abr_clear": (lambda: old.fetch(ABR, "clear-glass"), []), "asheville": (lambda: old.fetch(ASH, ""), []), "ga": (lambda: old.fetch(GA, "borosilicate-glass-rod"), []), "eb": (lambda: old.fetch(EB, ""), []),
-            "lws": (lambda: {c: lws_category(c) for c in empty}, empty), "lws_clear": (lambda: lws_clear(quick), {}), "ma": (lambda: old.fetch_molten("https://moltenaura.glass"), [])}
+            "lws": (lambda: {c: [lws_whole(x) for x in lws_category(c)] for c in empty}, empty), "lws_clear": (lambda: lws_clear(quick), {}), "ma": (lambda: old.fetch_molten("https://moltenaura.glass"), [])}
     raw = {}
     for name, (job, nothing) in jobs.items():
         try:
             raw[name] = job()
+            if name in tries:
+                out = {}
+                tries[name](out, copy.deepcopy(raw[name]))
+                enough(name, out)
         except Exception as e:
             report.append(f"{name} couldn't be read ({type(e).__name__}: {e}). Its old prices were kept.")
             raw[name] = nothing
+    WALLS.clear()
     return raw
 
 
