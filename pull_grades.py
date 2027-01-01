@@ -81,7 +81,7 @@ def add(items, raw, report):
         by = {i["id"]: i for i in items}
         for (k, store), p in found.items():
             i, f = by[k], f"{store}_{g}"
-            if i.get(f) and abs(p - i[f]) / i[f] > old.MAX_JUMP:
+            if i.get(f) and old.too_far(i[f], p):
                 report.append(f"- {i['name']}, {f}: ${i[f]:.2f} to ${p:.2f}, not used")
             else:
                 i[f] = p

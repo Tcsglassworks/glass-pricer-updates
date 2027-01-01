@@ -1,6 +1,6 @@
 """Builds glass.json, the glass list for Glass Studio OS 0.16.0 and newer: clear Simax and Schott, and color rod, tube and frit,
 with prices from ABR Imagery, Asheville Glass Supply, Lampwork Supply and the makers that sell their own.
-The same rules protect it as before: a missing price keeps the last good one, and a jump over 40% is only reported.
+The same rules protect it as before: a missing price keeps the last good one, and one that drops over 40% or more than doubles is only reported.
 Usage: pull_glass.py [--saved FOLDER]     --saved reads store lists kept in a folder instead of the stores
 """
 import copy
@@ -401,7 +401,7 @@ def merge(items, found, report):
         for field, got in (("", e["prices"]), ("4", e["jars"])):
             for store, price in got.items():
                 was = i.get(store + field)
-                if was and abs(price - was) / was > old.MAX_JUMP:
+                if was and old.too_far(was, price):
                     odd.append(f"{BRANDS.get(i['brand'], '')} {i['name']}, {store}: ${was:.2f} to ${price:.2f}")
                 else:
                     i[store + field] = price
@@ -515,10 +515,28 @@ def from_stores(report, quick=False):
     return raw
 
 
+def remember(changes, before, items, today):
+    """What every store's price did, newest first: [day, id, which price, was, now]. A year of it, for the panel. Under 1% is only rounding."""
+    was = {i["id"]: i for i in before}
+    for i in items:
+        for f in (s + k for s in STORES for k in ("", "4", "_o", "_s")):
+            a, b = was.get(i["id"], {}).get(f), i.get(f)
+            if not a or not b or abs(b - a) < a * .01:
+                continue
+            same = next((c for c in changes if c[:3] == [today, i["id"], f]), None)      # twice in one day: from where it began
+            if same:
+                same[4] = b
+            else:
+                changes.insert(0, [today, i["id"], f, a, b])
+    year = str(int(today[:4]) - 1) + today[4:]
+    return [c for c in changes if c[0] > year and c[3] != c[4]][:400]
+
+
 def main():
     path, today = HERE / "glass.json", date.today().isoformat()
     data, report = json.loads(path.read_text()), [f"# Glass price check, {today}", ""]
     before = json.dumps(data["items"], sort_keys=True)
+    data.setdefault("changes", [])
     raw = json.loads((Path(sys.argv[sys.argv.index("--saved") + 1]) / "raw.json").read_text()) if "--saved" in sys.argv else from_stores(report)
     items = data["items"]
     # the brands from before, read the way they always were
@@ -543,6 +561,7 @@ def main():
     data["items"] = in_order([i for i in items if any(i.get(s + f) for s in STORES for f in ("", "4", "_o", "_s"))])
     if any(raw[k] for k in ("abr", "asheville")):
         data["checked"] = today
+    data["changes"] = remember(data["changes"], json.loads(before), data["items"], today)
     if json.dumps(data["items"], sort_keys=True) != before:
         data["updated"] = today
     path.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace('{"id"', '\n{"id"') + "\n")

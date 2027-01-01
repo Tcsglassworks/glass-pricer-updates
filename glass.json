@@ -2174,4 +2174,4 @@
 {"id":"cnFTransparentpink3","name":"Transparent pink","brand":"cn","type":"color","unit":"lb","form":"frit","size":3,"abr4":9.5},
 {"id":"cnFTransparentpurple1","name":"Transparent purple","brand":"cn","type":"color","unit":"lb","form":"frit","size":1,"lws":20},
 {"id":"cnFTransparentpurple3","name":"Transparent purple","brand":"cn","type":"color","unit":"lb","form":"frit","size":3,"abr4":12.5},
-{"id":"cnFYellow1","name":"Yellow","brand":"cn","type":"color","unit":"lb","form":"frit","size":1,"lws":10}]}
+{"id":"cnFYellow1","name":"Yellow","brand":"cn","type":"color","unit":"lb","form":"frit","size":1,"lws":10}],"changes":[["2027-01-01","gaTangie","maker",44.0,51.75],["2027-01-01","gaSingularPassion","maker",63.29,41.25],["2027-01-01","gaRaven","maker",29.0,38.5],["2027-01-01","gaDarkAtlantis","maker",63.0,70.0],["2027-01-01","gaBlackViolet","maker",29.0,38.5],["2027-01-01","gaAbyss","maker",29.0,39.0]]}

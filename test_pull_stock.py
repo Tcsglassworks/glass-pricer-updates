@@ -61,6 +61,13 @@ assert sorted((k[0], e["name"], e.get("size")) for k, e in got.items()) == [("cn
 got = {}
 pg.read_ga(got, [{"title": "Raven, 9749", "variants": [{"title": "Frit / 4oz / 38 Grade", "price": "12.00"}, {"title": "Frit / 4oz Jar / 70 Grade", "price": "12.50"}, {"title": "Frit / 1lb / 70 Grade", "price": "48.00"}]}])
 assert [(e["size"], e["prices"], e["jars"]) for e in got.values()] == [(2, {}, {"maker": 12.0}), (3, {"maker": 48.0}, {"maker": 12.5})], got
+# Price rises are used, a doubling or a big drop isn't, and what changed is remembered
+assert [pg.old.too_far(29, n) for n in (41.25, 57, 59, 20, 17)] == [False, False, True, False, True]
+ch = pg.remember([], [{"id": "a", "abr": 10, "lws": 50}, {"id": "b", "maker4": 12}], [{"id": "a", "abr": 14, "lws": 50.2}, {"id": "b", "maker4": 11, "abr": 5}], "2027-01-01")
+assert sorted(ch) == [["2027-01-01", "a", "abr", 10, 14], ["2027-01-01", "b", "maker4", 12, 11]], ch
+ch = pg.remember(ch, [{"id": "a", "abr": 14}], [{"id": "a", "abr": 15}], "2027-01-01")
+assert ["2027-01-01", "a", "abr", 10, 15] in ch and len(ch) == 2
+assert pg.remember(ch, [{"id": "b", "maker4": 11}], [{"id": "b", "maker4": 13}], "2028-01-01") == [["2028-01-01", "b", "maker4", 11, 13]]
 real = (pg.enough, pg.lws_category, pg.lws_clear, pg.old.fetch, pg.old.fetch_molten)
 pg.lws_category = lambda c: [bare] if c == "northstar" else []
 pg.lws_clear = lambda quick=False: {}

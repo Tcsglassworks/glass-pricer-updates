@@ -2,7 +2,8 @@
 
 Rules that protect the price list:
 - A price that is missing, zero, or can't be understood is ignored. The last good price stays.
-- A price that jumps more than MAX_JUMP is NOT applied. It is listed in report.md for you to look at.
+- A price that goes up is used, unless it more than doubles: then it is nearly always a pound read as a jar.
+- A price that drops by more than MAX_JUMP is NOT applied. Both kinds are listed in report.md for you to look at.
 - If a store can't be reached, its prices stay as they were.
 Uses only Python's standard library.
 """
@@ -11,7 +12,14 @@ from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).parent
-MAX_JUMP = 0.40          # 40%
+MAX_JUMP = 0.40          # 40% down
+MAX_RISE = 2.0           # twice as much
+
+
+def too_far(was, now):
+    return now > was * MAX_RISE or now < was * (1 - MAX_JUMP)
+
+
 RODS_PER_LB = 453.6 / 43.6   # a 7 mm x 20 in rod weighs about 43.6 g
 STORES = {               # store: (name, address, collections to read; "" means the whole store)
     "abr": ("ABR Imagery", "https://abrimagery.com", ["color-glass", "clear-glass"]),
@@ -381,7 +389,7 @@ def apply(data, store, found):
         if not new:
             continue
         new = round(new, 2)
-        if old and abs(new - old) / old > MAX_JUMP:
+        if old and too_far(old, new):
             odd.append((i["name"], old, new))
         elif not old or abs(new - old) >= 0.01:
             changed.append((i["name"], old, new))
