@@ -2,8 +2,7 @@
 
 abr: 9561 products read, 0 prices changed
 asheville: 709 products read, 0 prices changed
-maker: 161 products read, 6 prices changed
-- big jump, not used: Eclipse: $29.00 to $41.25
+maker: 161 products read, 1 prices changed
 
 **Big jumps, not used. Please check these:**
 - Northstar Clear, lws: $37.00 to $9.50
