@@ -1,9 +1,12 @@
-# Glass price check, 2026-12-30
+# Glass price check, 2027-01-01
 
-abr: 3811 products read, 0 prices changed
-asheville: 466 products read, 0 prices changed
-maker: 181 products read, 0 prices changed
-- big jump, not used: Singular Passion: $63.29 to $35.00
+abr: 9561 products read, 0 prices changed
+asheville: 709 products read, 0 prices changed
+maker: 161 products read, 6 prices changed
+- big jump, not used: Eclipse: $29.00 to $41.25
+
+**Big jumps, not used. Please check these:**
+- Northstar Clear, lws: $37.00 to $9.50
 
 **Odds and seconds:**
 
